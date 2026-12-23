@@ -1,0 +1,3365 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Wat Ban Rai Quest — เกมบอกทางภาษาอังกฤษ วัดบ้านไร่ หลวงพ่อคูณ</title>
+  <meta name="description" content="ฝึกฟังและพูดบอกทางภาษาอังกฤษแบบไดนามิกกับนักท่องเที่ยวชาวต่างชาติ ณ วัดบ้านไร่ อ.ด่านขุนทด จ.นครราชสีมา พร้อมแผนที่ 8 ด่าน เกียรติบัตร และแดชบอร์ดคะแนน" />
+
+  <!-- Open Graph / Facebook / LINE -->
+  <!-- หมายเหตุ: ภาพปก OG ต้องเป็นลิงก์เต็ม (https://...) เท่านั้น ตอนนี้ดึงจาก Google Drive ให้ใช้งานได้ทันที -->
+  <!-- หากได้ลิงก์ GitHub Pages แล้ว สามารถเปลี่ยนเป็น https://ชื่อผู้ใช้.github.io/ชื่อโปรเจกต์/og_cover.jpg ได้เลยครับ -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="th_TH" />
+  <meta property="og:site_name" content="Wat Ban Rai Quest" />
+  <meta property="og:title" content="Wat Ban Rai Quest — เกมบอกทางภาษาอังกฤษ วัดบ้านไร่ หลวงพ่อคูณ" />
+  <meta property="og:description" content="ฝึกฟังและพูดบอกทางภาษาอังกฤษแบบไดนามิกกับนักท่องเที่ยวชาวต่างชาติ ณ วัดบ้านไร่ อ.ด่านขุนทด จ.นครราชสีมา" />
+  <meta property="og:image" content="https://lh3.googleusercontent.com/d/1tUp8uvwzeEHZ8q-YZMpeml8b_HJIF-Xd=w1200" />
+  <meta property="og:image:secure_url" content="https://lh3.googleusercontent.com/d/1tUp8uvwzeEHZ8q-YZMpeml8b_HJIF-Xd=w1200" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Wat Ban Rai Quest — English Guide Game วัดบ้านไร่ หลวงพ่อคูณ" />
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Wat Ban Rai Quest — เกมบอกทางภาษาอังกฤษ วัดบ้านไร่ หลวงพ่อคูณ" />
+  <meta name="twitter:description" content="ฝึกฟังและพูดบอกทางภาษาอังกฤษแบบไดนามิกกับนักท่องเที่ยวชาวต่างชาติ ณ วัดบ้านไร่ อ.ด่านขุนทด จ.นครราชสีมา" />
+  <meta name="twitter:image" content="https://lh3.googleusercontent.com/d/1tUp8uvwzeEHZ8q-YZMpeml8b_HJIF-Xd=w1200" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Fredoka:wght@500;600;700&family=IBM+Plex+Sans+Thai:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --ro-bg-sky: #071124;
+      --ro-card-light: rgba(255, 251, 240, 0.97);
+      --ro-gold: #e5b95c;
+    }
+
+    body {
+      font-family: 'IBM Plex Sans Thai', sans-serif;
+      background-color: #050c1d;
+      background-image:
+        radial-gradient(circle at 20% 10%, rgba(56, 189, 248, 0.18) 0%, transparent 42%),
+        radial-gradient(circle at 82% 8%, rgba(245, 158, 11, 0.2) 0%, transparent 45%),
+        radial-gradient(circle at 50% 90%, rgba(16, 185, 129, 0.14) 0%, transparent 50%),
+        linear-gradient(170deg, #040917 0%, #0b1b3a 52%, #071228 100%);
+      background-attachment: fixed;
+      color: #f8fafc;
+      min-height: 100vh;
+      margin: 0;
+      overflow-x: hidden;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    .font-rpg { font-family: 'Fredoka', 'IBM Plex Sans Thai', sans-serif; }
+    .font-title { font-family: 'Cinzel', 'IBM Plex Sans Thai', serif; }
+
+    .ro-window {
+      background: linear-gradient(180deg, rgba(16, 32, 60, 0.96) 0%, rgba(10, 22, 43, 0.98) 100%);
+      border: 2px solid #d4a64a;
+      box-shadow: inset 0 0 0 1px rgba(253, 224, 71, 0.28), 0 0 0 2px #091326, 0 14px 36px rgba(2, 6, 23, 0.72);
+      border-radius: 14px;
+      color: #f1f5f9;
+    }
+
+    .ro-window-light {
+      background: var(--ro-card-light);
+      border: 2px solid #d4a64a;
+      box-shadow: 0 0 0 2px #0f172a, 0 12px 30px rgba(2, 6, 23, 0.6);
+      border-radius: 14px;
+      color: #1e293b;
+    }
+
+    .ro-header-bar {
+      background: linear-gradient(90deg, #0a1733 0%, #16305c 50%, #0d2144 100%);
+      color: #fde68a;
+      border-bottom: 1.5px solid rgba(212, 166, 74, 0.75);
+      border-radius: 12px 12px 0 0;
+      text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8);
+    }
+
+    .ro-subpanel {
+      background: rgba(20, 39, 71, 0.78);
+      border: 1.5px solid rgba(212, 166, 74, 0.45);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+      border-radius: 12px;
+    }
+
+    .ro-subpanel-light {
+      background: #ffffff;
+      border: 1.5px solid rgba(59, 130, 246, 0.25);
+      border-radius: 12px;
+    }
+
+    .rpg-hud-bar {
+      background: linear-gradient(180deg, #1b365d 0%, #0e213d 100%);
+      border-top: 2px solid #d4a64a;
+      border-bottom: 2px solid #d4a64a;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.55);
+    }
+
+    .rpg-speech-bubble {
+      background: linear-gradient(180deg, #fffdf5 0%, #f7ebd2 100%);
+      border: 2px solid #c99a3e;
+      box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.85), 0 6px 18px rgba(0, 0, 0, 0.45);
+      color: #1e293b;
+      border-radius: 14px;
+    }
+
+    .rpg-pill-blue {
+      background: linear-gradient(180deg, #2b7de9 0%, #154c9e 100%);
+      border: 2px solid #d4a64a;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.45), 0 4px 10px rgba(0, 0, 0, 0.45);
+      color: #ffffff;
+    }
+
+    .rpg-pill-emerald {
+      background: linear-gradient(180deg, #1ea362 0%, #0f6b3e 100%);
+      border: 2px solid #d4a64a;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.4), 0 4px 10px rgba(0, 0, 0, 0.45);
+      color: #ffffff;
+    }
+
+    .rpg-choice-card {
+      background: linear-gradient(180deg, rgba(22, 43, 74, 0.94) 0%, rgba(13, 27, 50, 0.97) 100%);
+      border: 1.5px solid rgba(148, 163, 184, 0.42);
+      transition: all 0.15s ease;
+    }
+    .rpg-choice-card:hover {
+      border-color: #34d399;
+      background: linear-gradient(180deg, rgba(20, 68, 72, 0.92) 0%, rgba(14, 42, 54, 0.96) 100%);
+      box-shadow: 0 0 14px rgba(52, 211, 153, 0.25);
+    }
+
+    .rpg-recovery-card {
+      background: linear-gradient(180deg, rgba(66, 32, 6, 0.92) 0%, rgba(45, 20, 6, 0.96) 100%);
+      border: 1.5px solid rgba(251, 191, 36, 0.6);
+      transition: all 0.15s ease;
+    }
+    .rpg-recovery-card:hover {
+      border-color: #fde047;
+      box-shadow: 0 0 14px rgba(251, 191, 36, 0.3);
+    }
+
+    .ro-btn {
+      border: 1.5px solid rgba(212, 166, 74, 0.85);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.32), 0 3px 0 rgba(5, 11, 24, 0.85);
+      transition: transform 0.08s ease, box-shadow 0.08s ease, filter 0.12s ease;
+    }
+    .ro-btn:hover:not(:disabled) { filter: brightness(1.08); }
+    .ro-btn:active:not(:disabled) {
+      transform: translateY(2px);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2), 0 1px 0 rgba(5, 11, 24, 0.85);
+    }
+    .ro-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+    .ro-avatar {
+      border: 2.5px solid #e5b95c;
+      box-shadow: 0 0 0 2px #0b1830, 0 4px 12px rgba(0, 0, 0, 0.5);
+      background: #1e293b;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+
+    .ro-map-frame {
+      border: 2.5px solid #d4a64a;
+      box-shadow: 0 0 0 2px #071124, 0 12px 32px rgba(2, 6, 23, 0.72);
+      border-radius: 14px;
+      overflow: hidden;
+      position: relative;
+      background: #0d2a3d;
+    }
+
+    #mapCanvas { display: block; width: 100%; height: 100%; cursor: pointer; }
+
+    @keyframes pulseMic {
+      0%, 100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(225, 29, 72, 0.6); }
+      50% { transform: scale(1.03); box-shadow: 0 0 0 12px rgba(225, 29, 72, 0); }
+    }
+    .mic-listening { animation: pulseMic 1.1s infinite; }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade-up { animation: fadeUp 0.22s ease-out forwards; }
+  </style>
+</head>
+<body class="py-2 px-2 sm:py-4 sm:px-4 flex flex-col items-center">
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed top-4 left-1/2 -translate-x-1/2 z-[60] hidden max-w-[92vw] sm:max-w-md bg-slate-900/95 text-amber-100 text-sm sm:text-base font-medium px-4 py-2.5 rounded-xl shadow-2xl border-2 border-amber-400 text-center">
+  </div>
+
+  <!-- =========================================================================
+       MODAL 1: SPEAK-TO-GUIDE (WEB SPEECH API) POP-UP
+       ========================================================================= -->
+  <div id="speakGuideModal" class="fixed inset-0 z-50 hidden bg-slate-950/85 backdrop-blur-sm flex items-center justify-center p-3">
+    <div class="ro-window w-full max-w-md overflow-hidden animate-fade-up border-amber-400">
+      <div class="ro-header-bar px-4 py-2.5 flex items-center justify-between">
+        <span id="sgModalTitle" class="font-bold text-sm sm:text-base flex items-center gap-1.5">
+          <span>🗣️</span> <span>ลองพูดตามเสียงนี้ 1 ครั้ง!</span>
+        </span>
+        <span class="font-rpg text-xs font-bold bg-amber-400 text-slate-950 px-2 py-0.5 rounded-full">
+          +50 Z โบนัส
+        </span>
+      </div>
+      <div class="p-4 space-y-3.5">
+        <p id="sgModalSubtitle" class="text-xs sm:text-sm text-sky-200 leading-relaxed">
+          ฟังเสียงต้นแบบแล้วกดปุ่มไมค์เพื่อลองออกเสียงบอกทางให้ฝรั่งเดินตามได้เลยครับ
+        </p>
+
+        <!-- Target Sentence Card -->
+        <div class="rpg-speech-bubble p-3.5 space-y-1.5 text-center">
+          <div id="sgEnText" class="text-base sm:text-lg font-extrabold text-slate-900 leading-snug">
+            Go straight and turn left.
+          </div>
+          <div id="sgThText" class="text-xs sm:text-sm font-bold text-emerald-800">
+            เดินตรงไปแล้วเลี้ยวซ้าย
+          </div>
+          <div id="sgPhoneticText" class="text-xs sm:text-sm font-semibold text-amber-900 bg-amber-200/70 px-2.5 py-1 rounded-lg inline-block mt-1">
+            คำอ่าน: โก สเตรท แอนด์ เทิร์น เลฟท์
+          </div>
+        </div>
+
+        <!-- Audio Replay Buttons -->
+        <div class="grid grid-cols-2 gap-2">
+          <button type="button" onclick="replaySpeakGuideAudio(0.92)"
+            class="rpg-pill-blue ro-btn text-xs sm:text-sm font-bold py-2 px-3 rounded-xl flex items-center justify-center gap-1.5">
+            <span>🔊</span> <span>ฟังอีกครั้ง</span>
+          </button>
+          <button type="button" onclick="replaySpeakGuideAudio(0.72)"
+            class="rpg-pill-emerald ro-btn text-xs sm:text-sm font-bold py-2 px-3 rounded-xl flex items-center justify-center gap-1.5">
+            <span>🐢</span> <span>ฟังช้าๆ</span>
+          </button>
+        </div>
+
+        <!-- Big Microphone Button -->
+        <button id="btnSgMic" type="button" onclick="startSpeakGuideSTT()"
+          class="ro-btn w-full bg-gradient-to-r from-rose-600 to-pink-600 text-white font-extrabold text-base py-3 rounded-xl flex items-center justify-center gap-2">
+          <span>🎤</span> <span id="btnSgMicLabel">กดแล้วพูดตาม 1 ครั้ง</span>
+        </button>
+
+        <!-- STT Feedback Area -->
+        <div id="sgSttFeedback" class="hidden text-xs sm:text-sm text-center p-2.5 rounded-xl font-semibold"></div>
+
+        <!-- Action Footer (Walk Now / Skip) -->
+        <div class="pt-1 flex flex-col gap-2">
+          <button id="btnSgProceed" type="button" onclick="proceedAfterSpeakGuide()"
+            class="hidden ro-btn w-full bg-emerald-500 text-slate-950 font-extrabold text-base py-2.5 rounded-xl">
+            🚶‍♂️ เยี่ยมมาก! ให้ฝรั่งเดินตามทางนี้เลย ▶
+          </button>
+          <button id="btnSgSkip" type="button" onclick="proceedAfterSpeakGuide()"
+            class="w-full text-xs sm:text-sm text-slate-300 hover:text-amber-200 underline py-1.5 font-medium">
+            ⏭️ ข้ามการพูด / ให้ฝรั่งเดินตามทางนี้เลย
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       MODAL 2: WAT BAN RAI PASSPORT (STAGE SELECT & REPLAY FOR BEST SCORE)
+       ========================================================================= -->
+  <div id="passportModal" class="fixed inset-0 z-50 hidden bg-slate-950/85 backdrop-blur-sm flex items-center justify-center p-3">
+    <div class="ro-window w-full max-w-md overflow-hidden animate-fade-up max-h-[90vh] flex flex-col">
+      <div class="ro-header-bar px-4 py-2.5 flex items-center justify-between shrink-0">
+        <span class="font-bold text-sm sm:text-base flex items-center gap-1.5">
+          <span>🗺️</span> <span>พาสปอร์ตวัดบ้านไร่ (เลือกด่านฝึกซ้ำ)</span>
+        </span>
+        <button onclick="closePassportModal()" class="text-amber-200 hover:text-white font-bold text-lg px-1">✕</button>
+      </div>
+      <div class="p-4 space-y-3 overflow-y-auto">
+        <div class="ro-subpanel p-3 flex items-center justify-between">
+          <div>
+            <div class="text-xs text-slate-300">คะแนนสูงสุดรวม (High Score)</div>
+            <div id="passportTotalScore" class="font-rpg text-xl font-extrabold text-amber-300">0 / 1,200 Z</div>
+          </div>
+          <div class="text-right">
+            <div class="text-xs text-slate-300">กติกาเรียนรู้ไม่จำกัด</div>
+            <div class="text-[11px] text-emerald-300 font-bold">เล่นซ้ำอัปเกรดดาวได้ทุกด่าน!</div>
+          </div>
+        </div>
+
+        <div id="passportGrid" class="space-y-2"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       MODAL 3: ARTWORK, CUSTOM MAP BG & CLEAR VOICE SETTINGS
+       ========================================================================= -->
+  <div id="wihanModal" class="fixed inset-0 z-50 hidden bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-3">
+    <div class="ro-window w-full max-w-md overflow-hidden animate-fade-up max-h-[90vh] overflow-y-auto">
+      <div class="ro-header-bar px-4 py-2.5 flex items-center justify-between sticky top-0 z-10">
+        <span class="font-bold text-sm sm:text-base flex items-center gap-1.5">
+          <span>🎨</span> <span>ตั้งค่าภาพฉาก & เสียงพูดภาษาอังกฤษ</span>
+        </span>
+        <button onclick="closeWihanModal()" class="text-amber-200 hover:text-white font-bold text-lg px-1">✕</button>
+      </div>
+      <div class="p-4 space-y-4">
+        <div class="ro-subpanel p-3 space-y-2">
+          <div class="text-xs sm:text-sm font-bold text-amber-300">1. ภาพแบนเนอร์ด้านบน (วิหารเทพฯ + หลวงพ่อคูณ)</div>
+          <div id="wihanModalPreview" class="w-full h-28 mx-auto rounded-lg border border-amber-400/60 overflow-hidden bg-slate-950 flex items-center justify-center">
+            <span class="text-4xl">🛕</span>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <label for="inputWihanPhoto"
+              class="ro-btn cursor-pointer bg-amber-400 text-slate-950 font-bold text-xs px-3 py-1.5 rounded-lg flex items-center gap-1">
+              <span>🖼️</span> <span>อัปโหลดภาพแบนเนอร์</span>
+            </label>
+            <button id="btnResetWihanPhoto" onclick="resetWihanPhoto()"
+              class="hidden ro-btn bg-slate-700 text-slate-100 font-bold text-xs px-3 py-1.5 rounded-lg">
+              ใช้ภาพค่าเริ่มต้น
+            </button>
+          </div>
+          <input id="inputWihanPhoto" type="file" accept="image/*" class="hidden" onchange="handleWihanPhotoUpload(event)" />
+        </div>
+
+        <div class="ro-subpanel p-3 space-y-2">
+          <div class="text-xs sm:text-sm font-bold text-emerald-300">2. ภาพฉากแผนที่หลัก</div>
+          <div id="mapBgModalPreview" class="w-full h-28 mx-auto rounded-lg border border-emerald-400/60 overflow-hidden bg-slate-950 flex items-center justify-center text-xs text-slate-400">
+            กำลังโหลดภาพฉาก...
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <label for="inputMapBgPhoto"
+              class="ro-btn cursor-pointer bg-emerald-500 text-slate-950 font-bold text-xs px-3 py-1.5 rounded-lg flex items-center gap-1">
+              <span>🗺️</span> <span>อัปโหลดภาพฉากแผนที่</span>
+            </label>
+            <button id="btnResetMapBg" onclick="resetMapBgPhoto()"
+              class="hidden ro-btn bg-slate-700 text-slate-100 font-bold text-xs px-3 py-1.5 rounded-lg">
+              ใช้ภาพค่าเริ่มต้น
+            </button>
+          </div>
+          <input id="inputMapBgPhoto" type="file" accept="image/*" class="hidden" onchange="handleMapBgUpload(event)" />
+        </div>
+
+        <div class="ro-subpanel p-3 space-y-2">
+          <div class="text-xs sm:text-sm font-bold text-sky-300">3. เลือกเสียงพูดภาษาอังกฤษ (Web Speech API)</div>
+          <select id="voiceSelect" onchange="handleVoiceChange()"
+            class="w-full text-xs sm:text-sm px-2.5 py-2 rounded-lg border border-amber-400/50 bg-slate-900 text-white focus:outline-none">
+            <option value="">กำลังค้นหาเสียงที่ชัดที่สุดในเครื่อง...</option>
+          </select>
+          <button type="button" onclick="speakText('Excuse me, where is the main temple hall?', 0.92)"
+            class="ro-btn bg-sky-600 text-white font-bold text-xs px-3 py-1.5 rounded-lg">
+            🔊 ทดสอบฟังเสียงพูดนี้
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       MODAL 4: GOOGLE SHEETS SYNC SETTINGS
+       ========================================================================= -->
+  <div id="sheetsModal" class="fixed inset-0 z-50 hidden bg-slate-900/75 backdrop-blur-sm flex items-center justify-center p-3">
+    <div class="ro-window w-full max-w-md overflow-hidden animate-fade-up">
+      <div class="ro-header-bar px-4 py-2.5 flex items-center justify-between">
+        <span class="font-bold text-sm sm:text-base flex items-center gap-1.5">
+          <span>⚙️</span> <span>เชื่อมต่อฐานข้อมูล Google Sheets</span>
+        </span>
+        <button onclick="closeSheetsModal()" class="text-white/90 hover:text-white font-bold text-lg px-1">✕</button>
+      </div>
+      <div class="p-4 space-y-3">
+        <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+          วาง <strong>Google Apps Script Web App URL</strong> เพื่อให้ระบบบันทึกคะแนนสูงสุดของผู้เรียนลง Google Sheets อัตโนมัติเมื่อจบเกม
+        </p>
+        <div>
+          <label for="modalSheetsUrl" class="block text-xs sm:text-sm font-bold text-amber-200 mb-1">
+            Apps Script Web App URL
+          </label>
+          <input id="modalSheetsUrl" type="url" placeholder="https://script.google.com/macros/s/.../exec"
+            class="w-full text-sm px-3 py-2 rounded-lg border border-amber-400/50 focus:border-amber-300 focus:outline-none bg-slate-900 text-white" />
+        </div>
+        <div id="modalSheetsStatus" class="text-xs font-semibold text-slate-200 bg-slate-900/80 px-3 py-2 rounded-lg border border-slate-700">
+          สถานะ: ยังไม่ได้เชื่อมต่อ (Demo Mode)
+        </div>
+        <div class="flex flex-wrap gap-2 pt-1">
+          <button onclick="saveSheetsUrl('modal')"
+            class="ro-btn flex-1 bg-blue-600 text-white font-bold text-sm py-2 px-3 rounded-lg">
+            💾 บันทึก URL
+          </button>
+          <button onclick="testSheetsConnection('modal')"
+            class="ro-btn bg-emerald-600 text-white font-bold text-sm py-2 px-3 rounded-lg">
+            🔗 ทดสอบเชื่อมต่อ
+          </button>
+          <button onclick="clearSheetsUrl()"
+            class="ro-btn bg-slate-700 text-slate-100 font-bold text-sm py-2 px-3 rounded-lg">
+            ล้างค่า
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Responsive Container -->
+  <main id="appContainer" class="w-full max-w-[540px] transition-all duration-300">
+
+    <!-- =========================================================================
+         SCREEN 1: CHARACTER CREATION
+         ========================================================================= -->
+    <section id="screen-start" class="ro-window overflow-hidden animate-fade-up">
+      <div class="ro-header-bar px-4 py-2.5 flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <span class="w-2.5 h-2.5 rounded-full bg-amber-300 shadow-[0_0_8px_#fde047]"></span>
+          <span class="font-rpg text-xs sm:text-sm tracking-wide">WAT BAN RAI • DYNAMIC QUEST</span>
+        </div>
+        <div class="flex items-center gap-1.5">
+          <button onclick="openWihanModal()" title="ตั้งค่าภาพฉากและเสียง"
+            class="bg-amber-400/25 hover:bg-amber-400/40 text-amber-100 text-xs font-bold px-2 py-1 rounded-md border border-amber-300/60">
+            🎨 ฉาก/เสียง
+          </button>
+          <button onclick="openSheetsModal()" title="ตั้งค่า Google Sheets"
+            class="bg-white/15 hover:bg-white/25 text-white text-xs font-bold px-2 py-1 rounded-md border border-white/35">
+            ⚙️ Sheets
+          </button>
+          <button onclick="openDashboardFrom('start')"
+            class="bg-amber-400 hover:bg-amber-300 text-slate-950 text-xs font-bold px-2.5 py-1 rounded-md border border-amber-700">
+            📊 แดชบอร์ด
+          </button>
+        </div>
+      </div>
+
+      <!-- Hero Banner -->
+      <div id="heroBannerDropzone"
+        onclick="document.getElementById('inputWihanPhoto').click()"
+        ondragover="handleBannerDragOver(event)"
+        ondragleave="handleBannerDragLeave(event)"
+        ondrop="handleBannerDrop(event)"
+        class="relative overflow-hidden bg-slate-950 border-b-2 border-amber-500 cursor-pointer group transition">
+        <img id="heroArtworkImg" alt="วิหารเทพวิทยาคม หลวงพ่อคูณ" class="hidden w-full aspect-video object-cover object-center block" />
+        <svg id="heroLowPolySvg" viewBox="0 0 640 280" class="w-full h-48 sm:h-56 block" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#040b24"/><stop offset="100%" stop-color="#1e3a8a"/>
+            </linearGradient>
+            <radialGradient id="goldAura" cx="50%" cy="38%" r="36%">
+              <stop offset="0%" stop-color="#fde047" stop-opacity="0.95"/><stop offset="100%" stop-color="#1e3a8a" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <rect width="640" height="280" fill="url(#skyGrad)"/>
+          <rect width="640" height="200" fill="url(#goldAura)"/>
+          <polygon points="155,198 320,104 485,198" fill="#d97706"/>
+          <rect x="0" y="204" width="640" height="76" fill="#0b1f54"/>
+        </svg>
+        <div id="heroOverlayTitle" class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-950/95 via-slate-950/75 to-transparent px-4 pt-8 pb-3 text-center">
+          <h1 class="font-title text-lg sm:text-xl font-extrabold text-amber-300 tracking-wide drop-shadow">
+            WAT BAN RAI QUEST
+          </h1>
+          <p class="text-sm sm:text-base font-bold text-white drop-shadow">
+            เกมบอกทางภาษาอังกฤษแบบไดนามิก • ฝึกพูดตามได้ทุกด่าน
+          </p>
+        </div>
+        <div id="heroUploadHint" class="absolute top-2.5 right-2.5 bg-slate-950/80 group-hover:bg-amber-400 text-amber-200 group-hover:text-slate-950 text-[11px] font-bold px-2.5 py-1 rounded-full border border-amber-400/70 transition">
+          🖼️ เปลี่ยนภาพแบนเนอร์
+        </div>
+      </div>
+
+      <!-- Character Creation Form -->
+      <div class="p-4 sm:p-5 space-y-4">
+        <div class="ro-subpanel p-3.5 flex items-center gap-3.5">
+          <div id="profileAvatarPreview" class="ro-avatar w-16 h-16 rounded-full flex items-center justify-center"></div>
+          <div class="flex-1 min-w-0">
+            <h2 class="text-base font-bold text-amber-200">สร้างตัวละครผู้เรียน (Player Profile)</h2>
+            <p class="text-xs text-slate-300 mb-2">ถ่ายรูป/อัปโหลดรูป หรือเลือกตัวละคร RPG</p>
+            <label for="inputPhoto"
+              class="ro-btn inline-flex items-center gap-1.5 cursor-pointer bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold text-xs sm:text-sm px-3 py-1.5 rounded-lg">
+              <span>📷</span> <span>ถ่ายรูป / อัปโหลดรูป</span>
+            </label>
+            <input id="inputPhoto" type="file" accept="image/*" capture="user" class="hidden" onchange="handlePhotoUpload(event)" />
+          </div>
+        </div>
+
+        <div>
+          <div class="text-xs font-bold text-slate-300 mb-1.5">หรือเลือกตัวละครเริ่มต้น:</div>
+          <div id="presetAvatarGrid" class="grid grid-cols-4 gap-2"></div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label for="inputNickname" class="block text-sm font-bold text-amber-200 mb-1">
+              ชื่อเล่นผู้เรียน <span class="text-rose-400">*</span>
+            </label>
+            <input id="inputNickname" type="text" maxlength="24" placeholder="เช่น พี่สมชาย, น้องฟ้า..."
+              class="w-full text-base px-3 py-2 rounded-xl border border-amber-400/60 focus:border-amber-300 focus:outline-none bg-slate-900/90 text-white placeholder-slate-400" />
+          </div>
+
+          <div>
+            <label for="inputInstitution" class="block text-sm font-bold text-amber-200 mb-1">
+              กลุ่ม / สถาบัน
+            </label>
+            <select id="inputInstitution" onchange="toggleCustomInstitution()"
+              class="w-full text-base px-3 py-2 rounded-xl border border-amber-400/60 focus:border-amber-300 focus:outline-none bg-slate-900/90 text-white">
+              <option value="สกร.อำเภอด่านขุนทด">สกร.อำเภอด่านขุนทด</option>
+              <option value="นักศึกษา/ชาวบ้าน">นักศึกษา/ชาวบ้าน</option>
+              <option value="อสม./ผู้นำชุมชน">อสม./ผู้นำชุมชน</option>
+              <option value="อื่นๆ">อื่นๆ (ระบุเอง)</option>
+            </select>
+          </div>
+        </div>
+
+        <input id="inputCustomInstitution" type="text" placeholder="ระบุชื่อกลุ่มหรือสถาบัน..."
+          class="hidden w-full text-base px-3 py-2 rounded-xl border border-amber-400/60 focus:border-amber-300 focus:outline-none bg-slate-900/90 text-white" />
+
+        <!-- Learning-First Gamification Highlight -->
+        <div class="ro-subpanel p-3 text-xs text-slate-200 space-y-1 border-emerald-400/40">
+          <div class="font-bold text-emerald-300">✨ ระบบการเรียนรู้แบบไม่กดดัน (Learning-First)</div>
+          <div>• <strong>เลือกช้อยส์ → ลองพูดตาม 1 ครั้ง (+50 Z) → ลุ้นฝรั่งเดินจริง!</strong></div>
+          <div>• <strong>บอกผิดไม่เป็นไร:</strong> ฝึกใช้ประโยค <em>"Sorry, turn back!"</em> พาฝรั่งเดินกลับทางได้</div>
+          <div>• <strong>เล่นซ้ำได้ไม่จำกัด:</strong> เก็บคะแนนสูงสุดรายด่านรวมเต็ม <strong>1,200 Z</strong></div>
+        </div>
+
+        <details class="ro-subpanel p-3 text-sm">
+          <summary class="cursor-pointer font-bold text-amber-200 flex items-center justify-between">
+            <span>⚙️ เชื่อมต่อ Google Sheets (สำหรับวิทยากร)</span>
+            <span id="startSheetsBadge" class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-slate-700 text-slate-200">Demo Mode</span>
+          </summary>
+          <div class="mt-2.5 space-y-2 pt-2 border-t border-amber-400/30">
+            <input id="startSheetsUrl" type="url" placeholder="วาง Google Apps Script Web App URL..."
+              class="w-full text-xs sm:text-sm px-3 py-2 rounded-lg border border-amber-400/40 focus:border-amber-300 focus:outline-none bg-slate-900 text-white" />
+            <div class="flex gap-2">
+              <button type="button" onclick="saveSheetsUrl('start')"
+                class="ro-btn bg-blue-600 text-white font-bold text-xs px-3 py-1.5 rounded-lg">
+                💾 บันทึก
+              </button>
+              <button type="button" onclick="testSheetsConnection('start')"
+                class="ro-btn bg-emerald-600 text-white font-bold text-xs px-3 py-1.5 rounded-lg">
+                🔗 ทดสอบการเชื่อมต่อ
+              </button>
+            </div>
+          </div>
+        </details>
+
+        <button onclick="handleStartProfile()"
+          class="ro-btn w-full bg-gradient-to-r from-amber-500 via-yellow-400 to-amber-500 text-slate-950 font-extrabold text-lg py-3 rounded-xl flex items-center justify-center gap-2">
+          <span>⚔️ เริ่มออกผจญภัย (Start Quest)</span>
+        </button>
+
+        <div id="resumeBanner" class="hidden bg-amber-950/70 border border-amber-400 rounded-xl p-3 text-sm text-amber-100 flex items-center justify-between gap-2">
+          <span>พบสถิติเดิมในเครื่องนี้</span>
+          <button onclick="resumeSavedGame()" class="font-bold underline text-amber-300 whitespace-nowrap">เล่นต่อเลย ▶</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         SCREEN 2: QUICK WARM-UP
+         ========================================================================= -->
+    <section id="screen-warmup" class="hidden ro-window overflow-hidden animate-fade-up">
+      <div class="ro-header-bar px-4 py-2.5 flex items-center justify-between">
+        <span class="font-rpg text-sm">🎧 TRAINING GROUND • ปรับหูคำศัพท์</span>
+        <button onclick="startGameMap()" class="text-xs sm:text-sm font-bold text-amber-200 hover:text-white underline">
+          ข้ามไปแผนที่เลย ⏭
+        </button>
+      </div>
+
+      <div class="p-4 sm:p-5 space-y-4">
+        <div class="ro-subpanel p-3.5 text-sm sm:text-base text-slate-200">
+          กดปุ่ม <strong class="text-sky-300">🔊</strong> เพื่อฟังเสียงคำศัพท์ 6 คำสำคัญที่ใช้บอกทางและพากลับทางในวัดบ้านไร่
+        </div>
+        <div id="warmupList" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
+        <button onclick="startGameMap()"
+          class="ro-btn w-full bg-gradient-to-r from-emerald-600 to-teal-600 text-white font-bold text-lg py-3 rounded-xl">
+          เข้าสู่แผนที่วัดบ้านไร่ ▶
+        </button>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         SCREEN 3: MAIN DYNAMIC RPG GAME SCREEN
+         ========================================================================= -->
+    <section id="screen-game" class="hidden space-y-2.5 animate-fade-up">
+
+      <!-- TOP HERO BANNER + HUD -->
+      <div class="ro-window overflow-hidden">
+        <div id="gameBannerContainer" class="relative h-24 sm:h-28 bg-slate-950 cursor-pointer overflow-hidden" onclick="openWihanModal()">
+          <img id="gameArtworkImg" alt="วิหารเทพวิทยาคม หลวงพ่อคูณ" class="hidden w-full h-full object-cover object-center" />
+          <svg id="gameDefaultBannerSvg" viewBox="0 0 640 160" class="w-full h-full block" preserveAspectRatio="xMidYMid slice">
+            <rect width="640" height="160" fill="#0b1f54"/>
+          </svg>
+          <div id="gameBannerOverlayTitle" class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/35 to-transparent flex flex-col items-center justify-end pb-2 px-3 text-center">
+            <div class="font-title text-base sm:text-xl font-extrabold text-amber-300 tracking-wider">WAT BAN RAI QUEST</div>
+            <div class="text-[11px] sm:text-xs font-bold text-amber-100/95">ENGLISH GUIDE GAME — วัดบ้านไร่</div>
+          </div>
+          <div class="absolute top-1.5 right-1.5 flex items-center gap-1" onclick="event.stopPropagation()">
+            <button onclick="openPassportModal()" title="เลือกด่านฝึกซ้ำ (Passport)"
+              class="bg-amber-400 hover:bg-amber-300 text-slate-950 text-[11px] font-extrabold px-2 py-1 rounded-md border border-amber-700">
+              🗺️ เลือกด่าน
+            </button>
+            <button onclick="openWihanModal()" title="ตั้งค่าภาพฉาก & เสียง"
+              class="bg-slate-900/80 hover:bg-slate-800 text-amber-200 text-[11px] font-bold px-2 py-1 rounded-md border border-amber-400/60">
+              🎨 ฉาก/เสียง
+            </button>
+            <button id="btnMute" onclick="toggleMute()" title="เปิด/ปิดเสียง"
+              class="bg-slate-900/80 hover:bg-slate-800 text-white text-xs font-bold w-7 h-7 rounded-md border border-amber-400/60 flex items-center justify-center">
+              🔊
+            </button>
+          </div>
+        </div>
+
+        <div class="rpg-hud-bar px-2.5 py-2 flex items-center justify-between gap-2">
+          <div class="flex items-center gap-2 min-w-0">
+            <div id="hudAvatar" class="ro-avatar w-10 h-10 rounded-full flex items-center justify-center"></div>
+            <div class="min-w-0">
+              <div id="hudNickname" class="text-xs sm:text-sm font-bold text-white truncate leading-tight">ผู้เรียน</div>
+              <div class="flex items-center gap-1.5 mt-0.5">
+                <span id="hudLevel" class="font-rpg text-[10px] font-bold text-amber-300">CP 1/8</span>
+                <span id="hudInstitution" class="text-[10px] text-slate-300 truncate max-w-[90px] sm:max-w-[130px]">สกร.ด่านขุนทด</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-2 bg-slate-950/60 border border-amber-400/50 rounded-lg px-2.5 py-1 shrink-0">
+            <span id="hudScore" class="font-rpg text-xs sm:text-sm font-bold text-amber-300">🏆 0 / 1200 Z</span>
+          </div>
+        </div>
+
+        <div class="h-1.5 w-full bg-slate-950 overflow-hidden">
+          <div id="hudExpBar" class="h-full bg-gradient-to-r from-amber-400 via-yellow-300 to-emerald-400 transition-all duration-300" style="width: 12.5%;"></div>
+        </div>
+      </div>
+
+      <!-- MAP VIEWPORT (4:5 FULL FRAME) -->
+      <div id="mapDropzone"
+        ondragover="handleMapDragOver(event)"
+        ondragleave="handleMapDragLeave(event)"
+        ondrop="handleMapDrop(event)"
+        class="ro-map-frame aspect-[4/5] w-full transition">
+        <canvas id="mapCanvas" onclick="handleCanvasClick(event)"></canvas>
+        <div id="emptyMapPrompt"
+          onclick="document.getElementById('inputMapBgPhoto').click()"
+          class="absolute inset-0 z-10 bg-slate-950/55 backdrop-blur-[1px] flex flex-col items-center justify-center p-4 text-center cursor-pointer hover:bg-slate-950/40 transition">
+          <div class="ro-window p-4 max-w-xs space-y-2 border-emerald-400">
+            <div class="text-3xl">🗺️</div>
+            <div class="text-sm font-bold text-amber-200">กำลังโหลดภาพฉากแผนที่...</div>
+            <p class="text-xs text-slate-300 leading-relaxed">
+              หากภาพยังไม่ขึ้น สามารถคลิกที่นี่เพื่อเลือกภาพฉากแผนที่จากเครื่องได้ทันที
+            </p>
+            <div class="ro-btn inline-block bg-emerald-500 text-slate-950 text-xs font-extrabold px-3 py-1.5 rounded-lg">
+              🖼️ เลือกภาพฉากแผนที่
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DIALOGUE & AUDIO BAR BELOW MAP -->
+      <div class="ro-window p-3 space-y-2.5">
+        <div class="flex items-center justify-between gap-2 text-[11px] sm:text-xs">
+          <div class="flex items-center gap-1.5 min-w-0">
+            <span id="mapStageTitle" class="font-bold text-amber-300 truncate">CP 1/8: ที่จอดรถ → ห้องน้ำ</span>
+            <span id="bossBadge" class="hidden font-rpg text-[10px] bg-rose-600 text-white px-2 py-0.5 rounded-full border border-amber-300 shrink-0">
+              👑 BOSS
+            </span>
+            <span id="recoveryModeBadge" class="hidden font-rpg text-[10px] bg-amber-500 text-slate-950 font-extrabold px-2 py-0.5 rounded-full shrink-0">
+              🔄 โหมดพากลับทาง
+            </span>
+          </div>
+          <span id="walkStatusBadge" class="text-[10px] sm:text-xs font-bold text-emerald-300 shrink-0">
+            แตะคำพูดเพื่อฟังเสียง
+          </span>
+        </div>
+
+        <div onclick="playPromptAudio(0.92)" title="คลิกเพื่อฟังเสียงคำถาม"
+          class="rpg-speech-bubble cursor-pointer p-2.5 sm:p-3 w-full text-left hover:brightness-105 transition">
+          <div class="flex items-start gap-2">
+            <span class="text-base sm:text-lg shrink-0 mt-0.5">🔊</span>
+            <div class="flex-1 min-w-0">
+              <div id="promptEnBox" class="text-sm sm:text-base font-bold text-slate-900 leading-snug">
+                Excuse me, where is the restroom?
+              </div>
+              <div id="promptThBox" class="text-xs sm:text-sm font-medium text-amber-900 mt-1 pt-1 border-t border-amber-400/50 leading-snug">
+                ขอโทษครับ ห้องน้ำอยู่ที่ไหนครับ?
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-2">
+          <button onclick="playPromptAudio(0.92)"
+            class="rpg-pill-blue ro-btn text-xs sm:text-sm font-bold py-1.5 px-3 rounded-xl flex items-center justify-center gap-1.5">
+            <span>🔊</span> <span>ฟังเสียง (Listen)</span>
+          </button>
+          <button onclick="playPromptAudio(0.72)"
+            class="rpg-pill-emerald ro-btn text-xs sm:text-sm font-bold py-1.5 px-3 rounded-xl flex items-center justify-center gap-1.5">
+            <span>🐢</span> <span>ฟังช้าๆ (Slow)</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Optional Hint Box (FREE - No Score Penalty!) -->
+      <div id="hintBox" class="hidden ro-window border-amber-400 bg-amber-950/90 p-3 text-xs sm:text-sm text-amber-100 animate-fade-up"></div>
+
+      <!-- SUSPENSEFUL WALKING BANNER -->
+      <div id="walkingBanner" class="hidden ro-window p-3.5 text-center border-emerald-400 animate-fade-up">
+        <div id="walkingBannerText" class="text-sm sm:text-base font-bold text-emerald-300 flex items-center justify-center gap-2">
+          <span class="animate-bounce">🚶‍♂️</span>
+          <span>ฝรั่งกำลังเดินตามทางที่คุณบอก... มาลุ้นกันว่าจะถึงไหม!</span>
+        </div>
+      </div>
+
+      <!-- MAIN CHOICES SECTION (ROUND 1) -->
+      <div id="choicesSection" class="ro-window p-3 sm:p-3.5 space-y-2.5">
+        <div class="text-xs font-bold text-sky-300 flex items-center justify-between">
+          <span>เลือกประโยคบอกทาง (กดแล้วจะได้ลองพูดตาม 1 ครั้ง):</span>
+          <span class="text-amber-300 font-rpg">Max 150 Z</span>
+        </div>
+        <div id="choicesContainer" class="space-y-2"></div>
+
+        <!-- Bottom Utility Bar -->
+        <div class="pt-2 border-t border-amber-400/30 flex flex-wrap items-center justify-between gap-2 text-[11px] sm:text-xs text-slate-300">
+          <div class="flex flex-wrap items-center gap-2.5">
+            <button onclick="showHint()" class="hover:text-amber-300 font-bold flex items-center gap-1">
+              <span>💡</span> <span>คำใบ้ (ฟรี)</span>
+            </button>
+            <button onclick="toggleReveal('th')" class="hover:text-emerald-300 font-bold flex items-center gap-1">
+              <span>🇹🇭</span> <span>ซ่อน/แสดงแปล</span>
+            </button>
+            <button id="btnChoiceTrans" onclick="toggleChoiceTranslations()" class="hover:text-sky-300 font-bold flex items-center gap-1">
+              <span>👁️</span> <span>ซ่อนแปลช้อยส์</span>
+            </button>
+          </div>
+          <div class="flex items-center gap-2.5">
+            <button onclick="openDashboardFrom('game')" class="text-sky-300 hover:text-white font-bold flex items-center gap-1">
+              <span>📊</span> <span>Dashboard</span>
+            </button>
+            <button onclick="openSheetsModal()" class="text-emerald-300 hover:text-white font-bold flex items-center gap-1">
+              <span>⚙️</span> <span>Sheets</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- DYNAMIC RECOVERY MISSION SECTION (WHEN TOURIST WALKS TO WRONG PLACE!) -->
+      <div id="recoverySection" class="hidden ro-window border-amber-400 bg-amber-950/95 p-3.5 sm:p-4 space-y-3 animate-fade-up">
+        <div class="flex items-start gap-2.5">
+          <span class="text-2xl">💦</span>
+          <div class="flex-1">
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="font-bold text-amber-300 text-base">อุ๊ย! ฝรั่งเดินหลงทาง — มาช่วยพากลับทางกัน!</h3>
+              <span class="font-rpg text-[11px] font-bold bg-amber-400 text-slate-950 px-2 py-0.5 rounded-full shrink-0">⭐⭐ 80 Z</span>
+            </div>
+            <p id="recoveryReasonText" class="text-xs sm:text-sm text-amber-100 mt-1"></p>
+          </div>
+        </div>
+
+        <div class="text-xs font-bold text-amber-200 bg-slate-950/50 px-3 py-1.5 rounded-lg border border-amber-400/40">
+          🔄 เลือกประโยคเรียกฝรั่งเดินย้อนกลับมาทางที่ถูก (แล้วลองพูดตาม 1 ครั้ง):
+        </div>
+
+        <div id="recoveryChoicesContainer" class="space-y-2"></div>
+
+        <!-- Reveal Offer if learner also misses recovery -->
+        <div id="revealOfferBox" class="hidden bg-slate-900/90 border border-amber-400 rounded-xl p-3 space-y-2">
+          <div class="text-xs font-bold text-amber-300">💡 ตัวช่วยเรียนรู้ (ไม่หักคะแนนเดิม)</div>
+          <p id="trapBreakdownText" class="text-xs sm:text-sm text-slate-200"></p>
+          <button onclick="revealCorrectAnswer()"
+            class="ro-btn w-full bg-amber-400 text-slate-950 font-bold text-sm py-2 rounded-lg">
+            🔓 ดูเฉลยและให้ฝรั่งเดินไปถึงจุดหมาย (+50 Z)
+          </button>
+        </div>
+
+        <div class="flex items-center justify-between pt-1 text-xs">
+          <button onclick="showHint()" class="text-amber-300 hover:underline font-bold">💡 ดูคำใบ้ฟรี</button>
+          <button onclick="retryStageFromStart()" class="text-sky-300 hover:underline font-bold">🔄 กลับไปเริ่มด่านนี้ใหม่</button>
+        </div>
+      </div>
+
+      <!-- QUEST CLEAR: MINI-LESSON + REPLAY OR NEXT -->
+      <div id="lessonBox" class="hidden ro-window border-emerald-400 bg-emerald-950/95 p-4 space-y-3 animate-fade-up">
+        <div class="flex items-center justify-between gap-2">
+          <div>
+            <h3 id="lessonTitle" class="font-bold text-emerald-300 text-base sm:text-lg flex items-center gap-1.5">
+              <span>✨</span> <span>QUEST CLEAR!</span>
+            </h3>
+            <div id="lessonStarsRow" class="text-sm mt-0.5">⭐⭐⭐</div>
+          </div>
+          <span id="pointsEarnedBadge" class="font-rpg font-bold text-xs sm:text-sm bg-amber-400 text-slate-950 px-2.5 py-1 rounded-full whitespace-nowrap">
+            150 / 150 Z
+          </span>
+        </div>
+
+        <div class="bg-slate-900/85 border border-emerald-400/50 rounded-xl p-3 space-y-1">
+          <div class="flex items-center justify-between">
+            <div class="text-xs font-bold text-emerald-300 uppercase">สรุปประโยคสำคัญ (Mini Lesson)</div>
+            <button onclick="playLessonPhraseAudio()"
+              class="text-xs font-bold bg-sky-700 hover:bg-sky-600 text-white px-2.5 py-1 rounded-lg border border-sky-400">
+              🔊 ฟังซ้ำ
+            </button>
+          </div>
+          <div id="lessonPattern" class="text-sm sm:text-base font-bold text-white"></div>
+          <div id="lessonThai" class="text-xs sm:text-sm text-emerald-100"></div>
+          <div id="lessonPronounce" class="text-xs text-amber-200 bg-amber-950/60 px-2.5 py-1.5 rounded-lg border border-amber-400/40 mt-1"></div>
+        </div>
+
+        <div id="lessonUpgradeNote" class="hidden text-xs font-bold text-amber-200 bg-amber-900/50 border border-amber-400/50 rounded-lg p-2.5 text-center">
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+          <button onclick="retryStageFromStart()"
+            class="ro-btn bg-slate-800 hover:bg-slate-700 text-amber-200 font-bold text-sm py-2.5 rounded-xl">
+            🔄 เล่นด่านนี้ซ้ำเพื่ออัปดาว
+          </button>
+          <button onclick="nextScenario()"
+            class="ro-btn bg-emerald-500 text-slate-950 font-extrabold text-base py-2.5 rounded-xl">
+            ไปด่านถัดไป ▶
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         SCREEN 4: CERTIFICATE & HIGH SCORE LEADERBOARD DASHBOARD
+         ========================================================================= -->
+    <section id="screen-dashboard" class="hidden ro-window-light overflow-hidden animate-fade-up">
+      <div class="ro-header-bar px-4 py-2.5 flex items-center justify-between gap-2">
+        <div class="flex items-center gap-2">
+          <button id="btnBackToGame" onclick="closeDashboard()"
+            class="bg-white/15 hover:bg-white/25 text-white text-xs font-bold px-2.5 py-1 rounded-md border border-white/35">
+            ◀ กลับ
+          </button>
+          <span class="font-rpg text-xs sm:text-sm tracking-wide">🏆 HIGH SCORE DASHBOARD</span>
+        </div>
+        <span id="syncStatusBadge" class="text-[11px] font-bold bg-slate-900/70 text-amber-200 px-2.5 py-1 rounded-full border border-amber-400/50">
+          บันทึกในเครื่อง (Demo Mode)
+        </span>
+      </div>
+
+      <div class="p-4 sm:p-5 space-y-4">
+        <!-- Personal Certificate Card -->
+        <div id="personalCertCard" class="bg-gradient-to-br from-amber-50 via-white to-blue-50 border-2 border-amber-400 rounded-2xl p-4 shadow-md">
+          <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
+            <div class="flex items-center gap-3">
+              <div id="certAvatar" class="ro-avatar w-14 h-14 rounded-full flex items-center justify-center"></div>
+              <div>
+                <div class="flex flex-wrap items-center gap-1.5 mb-1">
+                  <span id="certBadgeRank" class="inline-block font-rpg text-[11px] font-bold bg-amber-400 text-slate-950 px-2.5 py-0.5 rounded-full">
+                    WAT BAN RAI NOVICE
+                  </span>
+                  <span id="certSpecialTitles" class="text-[11px] font-bold text-indigo-700"></span>
+                </div>
+                <h2 id="certName" class="text-lg font-extrabold text-blue-950 leading-tight">ผู้เรียน</h2>
+                <div id="certInstitution" class="text-xs sm:text-sm text-slate-600">สกร.อำเภอด่านขุนทด</div>
+              </div>
+            </div>
+            <div class="text-right">
+              <div class="text-xs font-bold text-slate-500">คะแนนสูงสุด (High Score)</div>
+              <div id="certScore" class="font-rpg text-3xl font-extrabold text-amber-600">0</div>
+              <div class="text-[11px] font-bold text-slate-500">เต็ม 1,200 Z</div>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-3 gap-2 text-center mb-3">
+            <div class="bg-white border border-blue-200 rounded-xl p-2">
+              <div class="text-xs text-slate-500 font-semibold">ผ่านภารกิจ</div>
+              <div id="certCleared" class="font-rpg text-lg font-extrabold text-amber-700">0/8</div>
+            </div>
+            <div class="bg-white border border-blue-200 rounded-xl p-2">
+              <div class="text-xs text-slate-500 font-semibold">พูดตามผ่าน</div>
+              <div id="certSttCount" class="font-rpg text-lg font-extrabold text-blue-700">0/8 ด่าน</div>
+            </div>
+            <div class="bg-white border border-blue-200 rounded-xl p-2">
+              <div class="text-xs text-slate-500 font-semibold">กู้ทางสำเร็จ</div>
+              <div id="certRecoveryCount" class="font-rpg text-lg font-extrabold text-emerald-700">0 ครั้ง</div>
+            </div>
+          </div>
+
+          <div class="bg-blue-950 text-amber-50 rounded-xl overflow-hidden mb-3 border-2 border-amber-400">
+            <img id="certBannerImg" alt="วิหารเทพวิทยาคม หลวงพ่อคูณ" class="hidden w-full h-28 sm:h-36 object-cover object-center border-b border-amber-400/60" />
+            <div class="p-3.5">
+              <div class="font-bold text-amber-300 text-sm mb-0.5">🛕 เกียรติบัตรดิจิทัล • วัดบ้านไร่ หลวงพ่อคูณ ปริสุทโธ</div>
+              <p class="text-xs sm:text-sm text-blue-100 leading-relaxed">
+                ขอชื่นชมในการฝึกฟังและพูดภาษาอังกฤษเพื่อต้อนรับและบอกทางนักท่องเที่ยวชาวต่างชาติ ณ วัดบ้านไร่ อ.ด่านขุนทด จ.นครราชสีมา
+              </p>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap gap-2">
+            <button onclick="openPassportModal()"
+              class="ro-btn flex-1 bg-blue-600 text-white font-bold text-sm py-2 px-3 rounded-xl">
+              🗺️ เลือกด่านฝึกซ้ำเพื่ออัปเกรดคะแนน
+            </button>
+          </div>
+        </div>
+
+        <!-- KPI Summary Cards -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+          <div class="ro-subpanel-light p-3 text-center">
+            <div class="text-xs text-slate-500 font-bold">ผู้เข้าเรียน</div>
+            <div id="kpiLearners" class="font-rpg text-2xl font-extrabold text-blue-950">0</div>
+          </div>
+          <div class="ro-subpanel-light p-3 text-center">
+            <div class="text-xs text-slate-500 font-bold">คะแนนเฉลี่ย</div>
+            <div id="kpiAvgScore" class="font-rpg text-2xl font-extrabold text-amber-600">0</div>
+          </div>
+          <div class="ro-subpanel-light p-3 text-center">
+            <div class="text-xs text-slate-500 font-bold">ผ่านฝึกพูด</div>
+            <div id="kpiSttRate" class="font-rpg text-2xl font-extrabold text-emerald-700">0%</div>
+          </div>
+          <div class="ro-subpanel-light p-3 text-center">
+            <div class="text-xs text-slate-500 font-bold">คะแนนเต็ม</div>
+            <div class="font-rpg text-xl font-extrabold text-indigo-700 mt-0.5">1,200 Z</div>
+          </div>
+        </div>
+
+        <!-- Filter & Actions -->
+        <div class="ro-subpanel-light p-3 flex flex-wrap items-center justify-between gap-2">
+          <div class="flex items-center gap-2 flex-1 min-w-[200px]">
+            <label for="filterInstitution" class="text-sm font-bold text-slate-800 whitespace-nowrap">กรองกลุ่ม:</label>
+            <select id="filterInstitution" onchange="renderDashboard()"
+              class="w-full text-sm px-2.5 py-1.5 rounded-lg border-2 border-blue-300 bg-white">
+              <option value="ALL">ทั้งหมดทุกกลุ่ม</option>
+              <option value="สกร.อำเภอด่านขุนทด">สกร.อำเภอด่านขุนทด</option>
+              <option value="นักศึกษา/ชาวบ้าน">นักศึกษา/ชาวบ้าน</option>
+              <option value="อสม./ผู้นำชุมชน">อสม./ผู้นำชุมชน</option>
+            </select>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <button onclick="loadScoresFromSheets()" id="btnRefreshSheets"
+              class="hidden ro-btn bg-blue-600 text-white font-bold text-xs sm:text-sm px-3 py-2 rounded-xl">
+              🔄 โหลดจาก Sheets
+            </button>
+            <button onclick="exportLeaderboardCSV()"
+              class="ro-btn bg-emerald-600 text-white font-bold text-xs sm:text-sm px-3 py-2 rounded-xl">
+              📥 Export CSV
+            </button>
+            <button onclick="restartGame()"
+              class="ro-btn bg-amber-400 text-slate-950 font-bold text-xs sm:text-sm px-3 py-2 rounded-xl">
+              🔄 เล่นรอบใหม่
+            </button>
+          </div>
+        </div>
+
+        <!-- Top 3 Podium -->
+        <div id="podiumContainer" class="grid grid-cols-3 gap-2 items-end pt-3"></div>
+
+        <!-- Full Ranked Table (High Score Deduplicated) -->
+        <div class="ro-subpanel-light overflow-hidden">
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse text-sm sm:text-base">
+              <thead>
+                <tr class="bg-blue-900 text-amber-200">
+                  <th class="py-2.5 px-3">อันดับ</th>
+                  <th class="py-2.5 px-3">ผู้เรียน / กลุ่ม (คะแนนสูงสุด)</th>
+                  <th class="py-2.5 px-3 text-center">ด่าน</th>
+                  <th class="py-2.5 px-3 text-center">พูด</th>
+                  <th class="py-2.5 px-3 text-right">High Score</th>
+                </tr>
+              </thead>
+              <tbody id="leaderboardBody" class="divide-y divide-blue-100 bg-white"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    /* =========================================================================
+       0. IMAGE & SHEETS CONFIG (พร้อมใช้งานร่วมกับโฟลเดอร์บน GitHub Pages)
+       ========================================================================= */
+    const IMAGE_CONFIG = {
+      // ระบบจะโหลดภาพจากโฟลเดอร์เดียวกันนี้ก่อน (โหลดไวมาก) หากหาไฟล์ไม่เจอจะสลับไปดึงจาก Google Drive ให้อัตโนมัติ
+      LOCAL_SCENE_SRC: "./scene_bg.jpg",
+      LOCAL_BANNER_SRC: "./banner.jpg",
+      DRIVE_SCENE_ID: "1Ib72QNANG3kgsH2UtZoVP-cHITF3voez",
+      DRIVE_BANNER_ID: "1MYskedo07w2Yva9kDAChOs6084ewMHLZ",
+      // วาง Google Apps Script Web App URL ตรงนี้เพื่อให้ทุกคนที่เปิดลิงก์ GitHub Pages ส่งคะแนนเข้า Sheets อัตโนมัติ
+      DEFAULT_SHEETS_URL: ""
+    };
+
+    /* =========================================================================
+       1. AVATARS, WARM-UP VOCAB & RPG SFX
+       ========================================================================= */
+
+    const PRESET_AVATARS = [
+      {
+        id: "novice", label: "ไกด์มือใหม่",
+        svg: `<svg viewBox="0 0 40 40" class="w-full h-full"><rect width="40" height="40" fill="#dbeafe"/><circle cx="20" cy="17" r="9" fill="#fed7aa" stroke="#1e3a8a" stroke-width="1.5"/><path d="M11 15 Q20 5 29 15 Z" fill="#2563eb" stroke="#1e3a8a" stroke-width="1.5"/><circle cx="17" cy="17" r="1.5" fill="#1e293b"/><circle cx="23" cy="17" r="1.5" fill="#1e293b"/><path d="M10 38 Q20 26 30 38 Z" fill="#3b82f6" stroke="#1e3a8a" stroke-width="1.5"/></svg>`
+      },
+      {
+        id: "acolyte", label: "นักศึกษา",
+        svg: `<svg viewBox="0 0 40 40" class="w-full h-full"><rect width="40" height="40" fill="#fef3c7"/><circle cx="20" cy="17" r="9" fill="#fde68a" stroke="#1e3a8a" stroke-width="1.5"/><path d="M10 14 Q20 6 30 14 L28 17 L12 17 Z" fill="#1e293b"/><circle cx="17" cy="18" r="1.5" fill="#1e293b"/><circle cx="23" cy="18" r="1.5" fill="#1e293b"/><path d="M10 38 Q20 26 30 38 Z" fill="#ffffff" stroke="#1e3a8a" stroke-width="1.5"/><rect x="18" y="28" width="4" height="10" fill="#1d4ed8"/></svg>`
+      },
+      {
+        id: "merchant", label: "ชาวบ้านใจดี",
+        svg: `<svg viewBox="0 0 40 40" class="w-full h-full"><rect width="40" height="40" fill="#dcfce7"/><ellipse cx="20" cy="12" rx="13" ry="4" fill="#ca8a04" stroke="#1e3a8a" stroke-width="1.5"/><circle cx="20" cy="18" r="8.5" fill="#fdba74" stroke="#1e3a8a" stroke-width="1.5"/><circle cx="17" cy="18" r="1.5" fill="#1e293b"/><circle cx="23" cy="18" r="1.5" fill="#1e293b"/><path d="M10 38 Q20 26 30 38 Z" fill="#15803d" stroke="#1e3a8a" stroke-width="1.5"/></svg>`
+      },
+      {
+        id: "ranger", label: "นักสำรวจ",
+        svg: `<svg viewBox="0 0 40 40" class="w-full h-full"><rect width="40" height="40" fill="#fce7f3"/><circle cx="20" cy="17" r="9" fill="#fed7aa" stroke="#1e3a8a" stroke-width="1.5"/><path d="M11 14 Q20 5 29 14 Z" fill="#e11d48" stroke="#1e3a8a" stroke-width="1.5"/><circle cx="17" cy="17" r="1.5" fill="#1e293b"/><circle cx="23" cy="17" r="1.5" fill="#1e293b"/><path d="M10 38 Q20 26 30 38 Z" fill="#d97706" stroke="#1e3a8a" stroke-width="1.5"/></svg>`
+      }
+    ];
+
+    const WARMUP_VOCAB = [
+      { en: "Go straight", th: "เดินตรงไป", phonetic: "โก สเตรท", icon: "⬆️" },
+      { en: "Turn left", th: "เลี้ยวซ้าย", phonetic: "เทิร์น เลฟท์", icon: "⬅️" },
+      { en: "Turn right", th: "เลี้ยวขวา", phonetic: "เทิร์น ไรท์", icon: "➡️" },
+      { en: "Sorry, turn back!", th: "ขอโทษครับ เดินย้อนกลับ", phonetic: "ซอร์-รี่, เทิร์น แบ็ค", icon: "🔄" },
+      { en: "Cross the bridge", th: "ข้ามสะพาน", phonetic: "ครอส เดอะ บริดจ์", icon: "🌉" },
+      { en: "Restroom / Museum", th: "ห้องน้ำ / พิพิธภัณฑ์", phonetic: "เรสท์-รูม / มิว-เซียม", icon: "🏛️" }
+    ];
+
+    let audioCtx = null;
+    function getAudioCtx() {
+      if (!audioCtx) {
+        const Ctx = window.AudioContext || window.webkitAudioContext;
+        if (Ctx) audioCtx = new Ctx();
+      }
+      if (audioCtx && audioCtx.state === "suspended") audioCtx.resume();
+      return audioCtx;
+    }
+
+    function playFanfareSFX() {
+      if (state.muted) return;
+      const ctxA = getAudioCtx();
+      if (!ctxA) return;
+      [523.25, 659.25, 783.99, 1046.5].forEach((freq, i) => {
+        const osc = ctxA.createOscillator();
+        const gain = ctxA.createGain();
+        osc.type = "triangle";
+        osc.frequency.value = freq;
+        const start = ctxA.currentTime + i * 0.09;
+        gain.gain.setValueAtTime(0.14, start);
+        gain.gain.exponentialRampToValueAtTime(0.001, start + 0.28);
+        osc.connect(gain);
+        gain.connect(ctxA.destination);
+        osc.start(start);
+        osc.stop(start + 0.3);
+      });
+    }
+
+    function playOopsSFX() {
+      if (state.muted) return;
+      const ctxA = getAudioCtx();
+      if (!ctxA) return;
+      [330, 261.63].forEach((freq, i) => {
+        const osc = ctxA.createOscillator();
+        const gain = ctxA.createGain();
+        osc.type = "sine";
+        osc.frequency.value = freq;
+        const start = ctxA.currentTime + i * 0.14;
+        gain.gain.setValueAtTime(0.16, start);
+        gain.gain.exponentialRampToValueAtTime(0.001, start + 0.22);
+        osc.connect(gain);
+        gain.connect(ctxA.destination);
+        osc.start(start);
+        osc.stop(start + 0.25);
+      });
+    }
+
+    /* =========================================================================
+       2. MAP NODES & 8 DYNAMIC SCENARIOS (WITH FULL DYNAMIC RECOVERY!)
+       ========================================================================= */
+
+    const MAP_NODES = {
+      parking:     { x: 0.85, y: 0.64, labelEn: "PARKING LOT",                   labelTh: "(ที่จอดรถ)",            isLandmark: true,  labelDy: 38 },
+      j_south:     { x: 0.67, y: 0.64, labelEn: "",                              labelTh: "",                      isLandmark: false },
+      restroom:    { x: 0.43, y: 0.64, labelEn: "RESTROOM",                      labelTh: "(ห้องน้ำ)",              isLandmark: true,  labelDy: 28 },
+      j_museum:    { x: 0.64, y: 0.47, labelEn: "",                              labelTh: "",                      isLandmark: false },
+      museum:      { x: 0.50, y: 0.47, labelEn: "LUANG POR KOON MUSEUM",         labelTh: "(พิพิธภัณฑ์หลวงพ่อคูณ)", isLandmark: true,  labelDy: 28 },
+      t_junction:  { x: 0.63, y: 0.36, labelEn: "",                              labelTh: "",                      isLandmark: false },
+      east_road:   { x: 0.85, y: 0.36, labelEn: "",                              labelTh: "",                      isLandmark: false },
+      j_ubosot:    { x: 0.61, y: 0.19, labelEn: "",                              labelTh: "",                      isLandmark: false },
+      ubosot:      { x: 0.47, y: 0.19, labelEn: "UBOSOT / WAT BAN RAI",          labelTh: "(อุโบสถวัดบ้านไร่)",     isLandmark: true,  labelDy: 34 },
+      bridge_east: { x: 0.56, y: 0.36, labelEn: "",                              labelTh: "",                      isLandmark: false },
+      wihan:       { x: 0.21, y: 0.36, labelEn: "VIHARN THEP WITTHAYAKHOM",      labelTh: "(วิหารเทพวิทยาคม)",      isLandmark: true,  labelDy: 56 },
+      shrine:      { x: 0.15, y: 0.15, labelEn: "SAN CHAO PHO PHRAYA THONGPHUN", labelTh: "(ศาลเจ้าพ่อพญาทองพูน)",  isLandmark: true,  labelDy: 26 }
+    };
+
+    const SCENARIOS = [
+      {
+        id: "q1",
+        title: "CP 1/8: ที่จอดรถ → ห้องน้ำ",
+        startNode: "parking",
+        targetNode: "restroom",
+        isBoss: false,
+        promptEn: "Excuse me, where is the restroom?",
+        promptTh: "ขอโทษครับ ห้องน้ำอยู่ที่ไหนครับ?",
+        hintTh: "ออกจากที่จอดรถแล้วเดินข้ามถนนตรงไปทางซ้ายมือ ห้องน้ำอยู่ฝั่งตรงข้ามเลยครับ",
+        lesson: {
+          pattern: "Go left across the road into the restroom area.",
+          thai: "เดินไปทางซ้ายข้ามถนน เข้าโซนห้องน้ำครับ",
+          pronounce: "โก เลฟท์ อะ-ครอส เดอะ โรด อิน-ทู เดอะ เรสท์-รูม แอ-เรีย"
+        },
+        choices: [
+          {
+            en: "Go straight north to the museum.",
+            th: "เดินตรงขึ้นเหนือไปที่พิพิธภัณฑ์",
+            phonetic: "โก สเตรท นอร์ท ทู เดอะ มิว-เซียม",
+            keywords: ["straight", "north", "museum"],
+            isCorrect: false,
+            path: ["parking", "j_south", "j_museum", "museum"],
+            wrongBubble: "Huh? This is the museum! Where is the restroom?",
+            trap: "ฝรั่งเดินตรงขึ้นไปโผล่ที่ 'พิพิธภัณฑ์หลวงพ่อคูณ' แล้วครับ มาช่วยเรียกเขากลับไปห้องน้ำกัน!",
+            recoveryChoices: [
+              {
+                en: "Sorry! Turn back south, then turn right to the restroom.",
+                th: "ขอโทษครับ! เดินย้อนลงใต้ แล้วเลี้ยวขวาไปห้องน้ำครับ",
+                phonetic: "ซอร์-รี่! เทิร์น แบ็ค เซาท์, เด็น เทิร์น ไรท์ ทู เดอะ เรสท์-รูม",
+                keywords: ["sorry", "back", "south", "right", "restroom"],
+                isCorrect: true,
+                path: ["museum", "j_museum", "j_south", "restroom"]
+              },
+              {
+                en: "Go straight north across the bridge.",
+                th: "เดินตรงขึ้นเหนือข้ามสะพานไปเลย",
+                phonetic: "โก สเตรท นอร์ท อะ-ครอส เดอะ บริดจ์",
+                keywords: ["straight", "bridge"],
+                isCorrect: false,
+                path: ["museum", "j_museum", "t_junction", "bridge_east", "wihan"],
+                wrongBubble: "Now I'm at the Viharn!"
+              }
+            ]
+          },
+          {
+            en: "Go left across the road into the restroom area.",
+            th: "เดินไปทางซ้ายข้ามถนน เข้าโซนห้องน้ำครับ",
+            phonetic: "โก เลฟท์ อะ-ครอส เดอะ โรด อิน-ทู เดอะ เรสท์-รูม แอ-เรีย",
+            keywords: ["left", "across", "road", "restroom"],
+            isCorrect: true,
+            path: ["parking", "j_south", "restroom"]
+          },
+          {
+            en: "Go straight and turn right into the village.",
+            th: "เดินตรงไปแล้วเลี้ยวขวาเข้าหมู่บ้าน",
+            phonetic: "โก สเตรท แอนด์ เทิร์น ไรท์ อิน-ทู เดอะ วิล-เลจ",
+            keywords: ["straight", "right", "village"],
+            isCorrect: false,
+            path: ["parking", "j_south", "t_junction", "east_road"],
+            wrongBubble: "Oh? I walked into the village!",
+            trap: "ฝรั่งเดินหลงเข้าไปในโซนหมู่บ้านแล้วครับ มาช่วยเรียกเขากลับมาห้องน้ำกัน!",
+            recoveryChoices: [
+              {
+                en: "Keep walking deeper into the village.",
+                th: "เดินตรงเข้าไปในหมู่บ้านอีก",
+                phonetic: "คีพ วอล์ค-กิ้ง ดีพ-เพอร์ อิน-ทู เดอะ วิล-เลจ",
+                keywords: ["keep", "walking", "village"],
+                isCorrect: false,
+                path: ["east_road", "t_junction", "east_road"],
+                wrongBubble: "Still no restroom here!"
+              },
+              {
+                en: "Sorry! Turn back to the road, go south, and turn right to the restroom.",
+                th: "ขอโทษครับ! เดินย้อนกลับไปที่ถนน เดินลงใต้ แล้วเลี้ยวขวาไปห้องน้ำครับ",
+                phonetic: "ซอร์-รี่! เทิร์น แบ็ค ทู เดอะ โรด, โก เซาท์, แอนด์ เทิร์น ไรท์ ทู เดอะ เรสท์-รูม",
+                keywords: ["sorry", "back", "south", "right", "restroom"],
+                isCorrect: true,
+                path: ["east_road", "t_junction", "j_south", "restroom"]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        id: "q2",
+        title: "CP 2/8: ที่จอดรถ → วิหารเทพวิทยาคม",
+        startNode: "parking",
+        targetNode: "wihan",
+        isBoss: false,
+        promptEn: "Excuse me, where is the main temple hall (Viharn)?",
+        promptTh: "ขอโทษครับ วิหารเทพวิทยาคมไปทางไหนครับ?",
+        hintTh: "เดินตรงขึ้นไปตามถนนหลักจนถึงแยกสะพานพญานาค แล้วเลี้ยวซ้ายข้ามสะพานครับ",
+        lesson: {
+          pattern: "Go straight and turn left at the intersection.",
+          thai: "เดินตรงไปแล้วเลี้ยวซ้ายที่ทางแยก (ข้ามสะพานพญานาค)",
+          pronounce: "โก สเตรท แอนด์ เทิร์น เลฟท์ แอท เดอะ อิน-เทอร์-เซค-ชัน"
+        },
+        choices: [
+          {
+            en: "Go straight and turn left at the intersection.",
+            th: "เดินตรงไปแล้วเลี้ยวซ้ายที่ทางแยก",
+            phonetic: "โก สเตรท แอนด์ เทิร์น เลฟท์ แอท เดอะ อิน-เทอร์-เซค-ชัน",
+            keywords: ["straight", "left", "intersection"],
+            isCorrect: true,
+            path: ["parking", "j_south", "j_museum", "t_junction", "bridge_east", "wihan"]
+          },
+          {
+            en: "Go straight and turn right into the village.",
+            th: "เดินตรงไปแล้วเลี้ยวขวาเข้าหมู่บ้าน",
+            phonetic: "โก สเตรท แอนด์ เทิร์น ไรท์ อิน-ทู เดอะ วิล-เลจ",
+            keywords: ["straight", "right", "village"],
+            isCorrect: false,
+            path: ["parking", "j_south", "j_museum", "t_junction", "east_road"],
+            wrongBubble: "Oops! This is the village, not the Viharn!",
+            trap: "ฝรั่งเลี้ยวขวาเข้าหมู่บ้านไปแล้วครับ เรียกให้เขาเดินย้อนกลับมาข้ามสะพานกัน!",
+            recoveryChoices: [
+              {
+                en: "Sorry! Turn back and walk straight across the bridge.",
+                th: "ขอโทษครับ! เดินย้อนกลับมาแล้วเดินตรงข้ามสะพานไปเลยครับ",
+                phonetic: "ซอร์-รี่! เทิร์น แบ็ค แอนด์ วอล์ค สเตรท อะ-ครอส เดอะ บริดจ์",
+                keywords: ["sorry", "back", "straight", "bridge"],
+                isCorrect: true,
+                path: ["east_road", "t_junction", "bridge_east", "wihan"]
+              },
+              {
+                en: "Turn left and go back to the parking lot.",
+                th: "เลี้ยวซ้ายกลับไปที่จอดรถ",
+                phonetic: "เทิร์น เลฟท์ แอนด์ โก แบ็ค ทู เดอะ พาร์ค-กิ้ง ล็อท",
+                keywords: ["left", "parking"],
+                isCorrect: false,
+                path: ["east_road", "t_junction", "j_south", "parking"],
+                wrongBubble: "Wait, back at the parking lot?"
+              }
+            ]
+          },
+          {
+            en: "Turn left into the restroom area.",
+            th: "เลี้ยวซ้ายเข้าโซนห้องน้ำ",
+            phonetic: "เทิร์น เลฟท์ อิน-ทู เดอะ เรสท์-รูม แอ-เรีย",
+            keywords: ["left", "restroom"],
+            isCorrect: false,
+            path: ["parking", "j_south", "restroom"],
+            wrongBubble: "Wait... this is the restroom!",
+            trap: "ฝรั่งเดินมาหยุดหน้าห้องน้ำแล้วครับ ช่วยบอกทางจากห้องน้ำขึ้นไปวิหารหน่อย!",
+            recoveryChoices: [
+              {
+                en: "Go straight across to the parking lot.",
+                th: "เดินตรงข้ามไปที่จอดรถ",
+                phonetic: "โก สเตรท อะ-ครอส ทู เดอะ พาร์ค-กิ้ง ล็อท",
+                keywords: ["straight", "parking"],
+                isCorrect: false,
+                path: ["restroom", "j_south", "parking"],
+                wrongBubble: "I'm back where I started!"
+              },
+              {
+                en: "Sorry! Go back to the road, turn left, and cross the bridge.",
+                th: "ขอโทษครับ! กลับไปที่ถนน เลี้ยวซ้ายขึ้นเหนือ แล้วข้ามสะพานครับ",
+                phonetic: "ซอร์-รี่! โก แบ็ค ทู เดอะ โรด, เทิร์น เลฟท์, แอนด์ ครอส เดอะ บริดจ์",
+                keywords: ["sorry", "back", "left", "bridge"],
+                isCorrect: true,
+                path: ["restroom", "j_south", "j_museum", "t_junction", "bridge_east", "wihan"]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        id: "q3",
+        title: "CP 3/8: ที่จอดรถ → พิพิธภัณฑ์หลวงพ่อคูณ",
+        startNode: "parking",
+        targetNode: "museum",
+        isBoss: false,
+        promptEn: "Where is Luang Por Koon Museum?",
+        promptTh: "พิพิธภัณฑ์หลวงพ่อคูณอยู่ที่ไหนครับ?",
+        hintTh: "เดินตรงขึ้นไปตามถนนหลัก พิพิธภัณฑ์จะอยู่ฝั่งซ้ายมือติดริมน้ำก่อนถึงสะพานครับ",
+        lesson: {
+          pattern: "Go straight. It's on your left, next to the pond.",
+          thai: "เดินตรงไป อยู่ทางซ้ายมือติดกับริมน้ำครับ",
+          pronounce: "โก สเตรท. อิทส์ ออน ยัวร์ เลฟท์, เน็กซ์ ทู เดอะ พอนด์"
+        },
+        choices: [
+          {
+            en: "Go straight past the bridge to the Ubosot.",
+            th: "เดินตรงเลยสะพานขึ้นไปที่อุโบสถ",
+            phonetic: "โก สเตรท พาสท์ เดอะ บริดจ์ ทู เดอะ อุ-โบ-สถ",
+            keywords: ["straight", "bridge", "ubosot"],
+            isCorrect: false,
+            path: ["parking", "j_south", "t_junction", "j_ubosot", "ubosot"],
+            wrongBubble: "Hmm, this is the Ubosot! Where is the museum?",
+            trap: "ฝรั่งเดินเลยขึ้นไปถึงอุโบสถแล้วครับ เรียกเขาเดินย้อนลงมานิดเดียวก็ถึงพิพิธภัณฑ์!",
+            recoveryChoices: [
+              {
+                en: "Sorry! Walk back south past the bridge. It's on your right.",
+                th: "ขอโทษครับ! เดินย้อนลงใต้ผ่านสะพาน จะอยู่ทางขวามือครับ",
+                phonetic: "ซอร์-รี่! วอล์ค แบ็ค เซาท์ พาสท์ เดอะ บริดจ์. อิทส์ ออน ยัวร์ ไรท์",
+                keywords: ["sorry", "back", "south", "right"],
+                isCorrect: true,
+                path: ["ubosot", "j_ubosot", "t_junction", "j_museum", "museum"]
+              },
+              {
+                en: "Cross the bridge to the island.",
+                th: "ข้ามสะพานไปเกาะกลางน้ำ",
+                phonetic: "ครอส เดอะ บริดจ์ ทู เดอะ ไอ-แลนด์",
+                keywords: ["cross", "bridge", "island"],
+                isCorrect: false,
+                path: ["ubosot", "j_ubosot", "t_junction", "bridge_east", "wihan"],
+                wrongBubble: "Whoa, this is the Viharn island!"
+              }
+            ]
+          },
+          {
+            en: "Go straight and turn right into the village.",
+            th: "เดินตรงไปแล้วเลี้ยวขวาเข้าหมู่บ้าน",
+            phonetic: "โก สเตรท แอนด์ เทิร์น ไรท์ อิน-ทู เดอะ วิล-เลจ",
+            keywords: ["straight", "right", "village"],
+            isCorrect: false,
+            path: ["parking", "j_south", "t_junction", "east_road"],
+            wrongBubble: "Where is the museum? I'm in the village!",
+            trap: "ฝรั่งเดินเข้าหมู่บ้านไปแล้วครับ เรียกเขากลับมาที่ถนนแล้วเลี้ยวซ้ายลงใต้กัน!",
+            recoveryChoices: [
+              {
+                en: "Go straight across the bridge.",
+                th: "เดินตรงข้ามสะพานไปเลย",
+                phonetic: "โก สเตรท อะ-ครอส เดอะ บริดจ์",
+                keywords: ["straight", "bridge"],
+                isCorrect: false,
+                path: ["east_road", "t_junction", "bridge_east", "wihan"],
+                wrongBubble: "That's the Viharn!"
+              },
+              {
+                en: "Sorry! Turn back to the road, turn left, and it's on your right.",
+                th: "ขอโทษครับ! ย้อนกลับไปที่ถนน เลี้ยวซ้ายลงใต้ แล้วจะอยู่ทางขวามือครับ",
+                phonetic: "ซอร์-รี่! เทิร์น แบ็ค ทู เดอะ โรด, เทิร์น เลฟท์, แอนด์ อิทส์ ออน ยัวร์ ไรท์",
+                keywords: ["sorry", "back", "left", "right"],
+                isCorrect: true,
+                path: ["east_road", "t_junction", "j_museum", "museum"]
+              }
+            ]
+          },
+          {
+            en: "Go straight. It's on your left, next to the pond.",
+            th: "เดินตรงไป อยู่ทางซ้ายมือติดกับริมน้ำครับ",
+            phonetic: "โก สเตรท. อิทส์ ออน ยัวร์ เลฟท์, เน็กซ์ ทู เดอะ พอนด์",
+            keywords: ["straight", "left", "pond"],
+            isCorrect: true,
+            path: ["parking", "j_south", "j_museum", "museum"]
+          }
+        ]
+      },
+      {
+        id: "q4",
+        title: "CP 4/8: ทางแยกสะพาน → อุโบสถวัดบ้านไร่",
+        startNode: "t_junction",
+        targetNode: "ubosot",
+        isBoss: false,
+        promptEn: "Where is the Ubosot (Wat Ban Rai Hall)?",
+        promptTh: "อุโบสถวัดบ้านไร่อยู่ตรงไหนครับ?",
+        hintTh: "จากทางแยกหน้าสะพาน ให้เดินตรงขึ้นไปอีกนิดแล้วเลี้ยวซ้ายจะเจออุโบสถหลังใหญ่เลยครับ",
+        lesson: {
+          pattern: "Go straight a little and turn left to the Ubosot.",
+          thai: "เดินตรงขึ้นไปอีกนิด แล้วเลี้ยวซ้ายเข้าอุโบสถครับ",
+          pronounce: "โก สเตรท อะ ลิท-เทิล แอนด์ เทิร์น เลฟท์ ทู เดอะ อุ-โบ-สถ"
+        },
+        choices: [
+          {
+            en: "Turn left now and cross the Naga bridge.",
+            th: "เลี้ยวซ้ายตอนนี้แล้วข้ามสะพานพญานาค",
+            phonetic: "เทิร์น เลฟท์ นาว แอนด์ ครอส เดอะ นา-ก้า บริดจ์",
+            keywords: ["left", "cross", "bridge"],
+            isCorrect: false,
+            path: ["t_junction", "bridge_east", "wihan"],
+            wrongBubble: "Oops! I'm at the Viharn island, not the Ubosot!",
+            trap: "ฝรั่งข้ามสะพานไปเกาะวิหารแล้วครับ เรียกเขาข้ามสะพานกลับมาแล้วเลี้ยวซ้ายขึ้นอุโบสถกัน!",
+            recoveryChoices: [
+              {
+                en: "Sorry! Cross back over the bridge, then turn left to the Ubosot.",
+                th: "ขอโทษครับ! ข้ามสะพานกลับมา แล้วเลี้ยวซ้ายขึ้นไปอุโบสถครับ",
+                phonetic: "ซอร์-รี่! ครอส แบ็ค โอ-เวอร์ เดอะ บริดจ์, เด็น เทิร์น เลฟท์ ทู เดอะ อุ-โบ-สถ",
+                keywords: ["sorry", "back", "bridge", "left", "ubosot"],
+                isCorrect: true,
+                path: ["wihan", "bridge_east", "t_junction", "j_ubosot", "ubosot"]
+              },
+              {
+                en: "Cross back and turn right to the parking lot.",
+                th: "ข้ามกลับมาแล้วเลี้ยวขวาไปที่จอดรถ",
+                phonetic: "ครอส แบ็ค แอนด์ เทิร์น ไรท์ ทู เดอะ พาร์ค-กิ้ง ล็อท",
+                keywords: ["back", "right", "parking"],
+                isCorrect: false,
+                path: ["wihan", "bridge_east", "t_junction", "j_south", "parking"],
+                wrongBubble: "Wait, I'm at the parking lot!"
+              }
+            ]
+          },
+          {
+            en: "Go straight a little and turn left to the Ubosot.",
+            th: "เดินตรงขึ้นไปอีกนิด แล้วเลี้ยวซ้ายเข้าอุโบสถครับ",
+            phonetic: "โก สเตรท อะ ลิท-เทิล แอนด์ เทิร์น เลฟท์ ทู เดอะ อุ-โบ-สถ",
+            keywords: ["straight", "left", "ubosot"],
+            isCorrect: true,
+            path: ["t_junction", "j_ubosot", "ubosot"]
+          },
+          {
+            en: "Turn right into the village.",
+            th: "เลี้ยวขวาเข้าโซนหมู่บ้าน",
+            phonetic: "เทิร์น ไรท์ อิน-ทู เดอะ วิล-เลจ",
+            keywords: ["right", "village"],
+            isCorrect: false,
+            path: ["t_junction", "east_road"],
+            wrongBubble: "This isn't the Ubosot!",
+            trap: "ฝรั่งเลี้ยวขวาเข้าหมู่บ้านแล้วครับ เรียกเขาเดินย้อนกลับมาแล้วขึ้นเหนือไปอุโบสถกัน!",
+            recoveryChoices: [
+              {
+                en: "Turn back and go south to the restroom.",
+                th: "เดินย้อนกลับแล้วลงใต้ไปห้องน้ำ",
+                phonetic: "เทิร์น แบ็ค แอนด์ โก เซาท์ ทู เดอะ เรสท์-รูม",
+                keywords: ["back", "south", "restroom"],
+                isCorrect: false,
+                path: ["east_road", "t_junction", "j_south", "restroom"],
+                wrongBubble: "This is the restroom!"
+              },
+              {
+                en: "Sorry! Turn back, turn right north, and turn left to the Ubosot.",
+                th: "ขอโทษครับ! เดินย้อนกลับ เลี้ยวขวาขึ้นเหนือ แล้วเลี้ยวซ้ายเข้าอุโบสถครับ",
+                phonetic: "ซอร์-รี่! เทิร์น แบ็ค, เทิร์น ไรท์ นอร์ท, แอนด์ เทิร์น เลฟท์ ทู เดอะ อุ-โบ-สถ",
+                keywords: ["sorry", "back", "right", "left", "ubosot"],
+                isCorrect: true,
+                path: ["east_road", "t_junction", "j_ubosot", "ubosot"]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        id: "q5",
+        title: "CP 5/8: วิหารเทพวิทยาคม → พิพิธภัณฑ์หลวงพ่อคูณ",
+        startNode: "wihan",
+        targetNode: "museum",
+        isBoss: false,
+        promptEn: "How do I go from the Viharn to the Museum?",
+        promptTh: "จากวิหารจะไปพิพิธภัณฑ์ยังไงครับ?",
+        hintTh: "เดินตรงข้ามสะพานพญานาคกลับมาถึงถนนหลัก เลี้ยวขวาเดินลงมา พิพิธภัณฑ์จะอยู่ทางขวามือครับ",
+        lesson: {
+          pattern: "Cross the bridge, turn right, and it's on your right.",
+          thai: "ข้ามสะพานกลับมา เลี้ยวขวา แล้วจะอยู่ทางขวามือครับ",
+          pronounce: "ครอส เดอะ บริดจ์, เทิร์น ไรท์, แอนด์ อิทส์ ออน ยัวร์ ไรท์"
+        },
+        choices: [
+          {
+            en: "Cross the bridge, turn right, and it's on your right.",
+            th: "ข้ามสะพานกลับมา เลี้ยวขวา แล้วจะอยู่ทางขวามือครับ",
+            phonetic: "ครอส เดอะ บริดจ์, เทิร์น ไรท์, แอนด์ อิทส์ ออน ยัวร์ ไรท์",
+            keywords: ["cross", "bridge", "right"],
+            isCorrect: true,
+            path: ["wihan", "bridge_east", "t_junction", "j_museum", "museum"]
+          },
+          {
+            en: "Cross the bridge and turn left to the Ubosot.",
+            th: "ข้ามสะพานแล้วเลี้ยวซ้ายขึ้นไปอุโบสถ",
+            phonetic: "ครอส เดอะ บริดจ์ แอนด์ เทิร์น เลฟท์ ทู เดอะ อุ-โบ-สถ",
+            keywords: ["cross", "left", "ubosot"],
+            isCorrect: false,
+            path: ["wihan", "bridge_east", "t_junction", "j_ubosot", "ubosot"],
+            wrongBubble: "Wait, this is the Ubosot!",
+            trap: "ฝรั่งเลี้ยวซ้ายขึ้นไปอุโบสถแล้วครับ เรียกเขาเดินย้อนลงใต้ผ่านสะพานไปพิพิธภัณฑ์กัน!",
+            recoveryChoices: [
+              {
+                en: "Sorry! Walk back south past the bridge. The museum is on your right.",
+                th: "ขอโทษครับ! เดินย้อนลงใต้ผ่านสะพาน พิพิธภัณฑ์อยู่ทางขวามือครับ",
+                phonetic: "ซอร์-รี่! วอล์ค แบ็ค เซาท์ พาสท์ เดอะ บริดจ์. เดอะ มิว-เซียม อิส ออน ยัวร์ ไรท์",
+                keywords: ["sorry", "back", "south", "museum", "right"],
+                isCorrect: true,
+                path: ["ubosot", "j_ubosot", "t_junction", "j_museum", "museum"]
+              },
+              {
+                en: "Go back to the Viharn island.",
+                th: "กลับไปที่เกาะวิหาร",
+                phonetic: "โก แบ็ค ทู เดอะ วิ-หาร ไอ-แลนด์",
+                keywords: ["back", "island"],
+                isCorrect: false,
+                path: ["ubosot", "j_ubosot", "t_junction", "bridge_east", "wihan"],
+                wrongBubble: "Back on the island again!"
+              }
+            ]
+          },
+          {
+            en: "Cross the bridge and go straight into the village.",
+            th: "ข้ามสะพานแล้วเดินตรงยาวเข้าหมู่บ้าน",
+            phonetic: "ครอส เดอะ บริดจ์ แอนด์ โก สเตรท อิน-ทู เดอะ วิล-เลจ",
+            keywords: ["cross", "straight", "village"],
+            isCorrect: false,
+            path: ["wihan", "bridge_east", "t_junction", "east_road"],
+            wrongBubble: "Oops, I went straight into the village!",
+            trap: "ฝรั่งเดินตรงเข้าหมู่บ้านไปแล้วครับ เรียกเขากลับมาที่แยกแล้วเลี้ยวซ้ายลงใต้กัน!",
+            recoveryChoices: [
+              {
+                en: "Turn back and cross the bridge again.",
+                th: "ย้อนกลับแล้วข้ามสะพานอีกรอบ",
+                phonetic: "เทิร์น แบ็ค แอนด์ ครอส เดอะ บริดจ์ อะ-เกน",
+                keywords: ["back", "bridge"],
+                isCorrect: false,
+                path: ["east_road", "t_junction", "bridge_east", "wihan"],
+                wrongBubble: "I'm back at the Viharn!"
+              },
+              {
+                en: "Sorry! Turn back, turn left south, and it's on your right.",
+                th: "ขอโทษครับ! เดินย้อนกลับ เลี้ยวซ้ายลงใต้ แล้วจะอยู่ทางขวามือครับ",
+                phonetic: "ซอร์-รี่! เทิร์น แบ็ค, เทิร์น เลฟท์ เซาท์, แอนด์ อิทส์ ออน ยัวร์ ไรท์",
+                keywords: ["sorry", "back", "left", "right"],
+                isCorrect: true,
+                path: ["east_road", "t_junction", "j_museum", "museum"]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        id: "q6",
+        title: "CP 6/8: อุโบสถ → กลับที่จอดรถ",
+        startNode: "ubosot",
+        targetNode: "parking",
+        isBoss: false,
+        promptEn: "How do I get back to the parking lot?",
+        promptTh: "จะกลับไปที่จอดรถทางไหนครับ?",
+        hintTh: "เดินออกมาที่ถนนหลักแล้วเดินตรงลงใต้ผ่านพิพิธภัณฑ์ จากนั้นเลี้ยวซ้ายเข้าที่จอดรถครับ",
+        lesson: {
+          pattern: "Walk straight south past the museum, then turn left to the parking lot.",
+          thai: "เดินตรงลงใต้ผ่านพิพิธภัณฑ์ แล้วเลี้ยวซ้ายเข้าที่จอดรถครับ",
+          pronounce: "วอล์ค สเตรท เซาท์ พาสท์ เดอะ มิว-เซียม, เด็น เทิร์น เลฟท์ ทู เดอะ พาร์ค-กิ้ง ล็อท"
+        },
+        choices: [
+          {
+            en: "Walk south and turn right across the bridge.",
+            th: "เดินลงมาแล้วเลี้ยวขวาข้ามสะพาน",
+            phonetic: "วอล์ค เซาท์ แอนด์ เทิร์น ไรท์ อะ-ครอส เดอะ บริดจ์",
+            keywords: ["south", "right", "bridge"],
+            isCorrect: false,
+            path: ["ubosot", "j_ubosot", "t_junction", "bridge_east", "wihan"],
+            wrongBubble: "My car isn't on the island!",
+            trap: "ฝรั่งข้ามไปเกาะวิหารแล้วครับ! เรียกเขาข้ามกลับมาแล้วเลี้ยวขวาลงใต้ไปที่จอดรถกัน",
+            recoveryChoices: [
+              {
+                en: "Sorry! Cross back, turn right south, and turn left to the parking lot.",
+                th: "ขอโทษครับ! ข้ามสะพานกลับ เลี้ยวขวาลงใต้ แล้วเลี้ยวซ้ายเข้าที่จอดรถครับ",
+                phonetic: "ซอร์-รี่! ครอส แบ็ค, เทิร์น ไรท์ เซาท์, แอนด์ เทิร์น เลฟท์ ทู เดอะ พาร์ค-กิ้ง ล็อท",
+                keywords: ["sorry", "back", "right", "left", "parking"],
+                isCorrect: true,
+                path: ["wihan", "bridge_east", "t_junction", "j_south", "parking"]
+              },
+              {
+                en: "Cross back and turn left to the Ubosot.",
+                th: "ข้ามกลับแล้วเลี้ยวซ้ายไปอุโบสถ",
+                phonetic: "ครอส แบ็ค แอนด์ เทิร์น เลฟท์ ทู เดอะ อุ-โบ-สถ",
+                keywords: ["back", "left", "ubosot"],
+                isCorrect: false,
+                path: ["wihan", "bridge_east", "t_junction", "j_ubosot", "ubosot"],
+                wrongBubble: "Back at the Ubosot!"
+              }
+            ]
+          },
+          {
+            en: "Walk straight south and turn right to the restroom.",
+            th: "เดินตรงลงใต้แล้วเลี้ยวขวาไปห้องน้ำ",
+            phonetic: "วอล์ค สเตรท เซาท์ แอนด์ เทิร์น ไรท์ ทู เดอะ เรสท์-รูม",
+            keywords: ["south", "right", "restroom"],
+            isCorrect: false,
+            path: ["ubosot", "j_ubosot", "t_junction", "j_south", "restroom"],
+            wrongBubble: "Almost! This is the restroom!",
+            trap: "เกือบถึงแล้วครับ แต่นี่หน้าห้องน้ำ บอกให้เขาเดินตรงข้ามถนนไปฝั่งตรงข้ามเลย!",
+            recoveryChoices: [
+              {
+                en: "Go back north to the museum.",
+                th: "เดินย้อนขึ้นเหนือไปพิพิธภัณฑ์",
+                phonetic: "โก แบ็ค นอร์ท ทู เดอะ มิว-เซียม",
+                keywords: ["back", "north", "museum"],
+                isCorrect: false,
+                path: ["restroom", "j_south", "j_museum", "museum"],
+                wrongBubble: "Now I'm at the museum!"
+              },
+              {
+                en: "Sorry! Just go straight across the road to the parking lot.",
+                th: "ขอโทษครับ! แค่เดินตรงข้ามถนนไปก็ถึงที่จอดรถเลยครับ",
+                phonetic: "ซอร์-รี่! จัสท์ โก สเตรท อะ-ครอส เดอะ โรด ทู เดอะ พาร์ค-กิ้ง ล็อท",
+                keywords: ["sorry", "straight", "across", "parking"],
+                isCorrect: true,
+                path: ["restroom", "j_south", "parking"]
+              }
+            ]
+          },
+          {
+            en: "Walk straight south past the museum, then turn left to the parking lot.",
+            th: "เดินตรงลงใต้ผ่านพิพิธภัณฑ์ แล้วเลี้ยวซ้ายเข้าที่จอดรถครับ",
+            phonetic: "วอล์ค สเตรท เซาท์ พาสท์ เดอะ มิว-เซียม, เด็น เทิร์น เลฟท์ ทู เดอะ พาร์ค-กิ้ง ล็อท",
+            keywords: ["straight", "south", "left", "parking"],
+            isCorrect: true,
+            path: ["ubosot", "j_ubosot", "t_junction", "j_museum", "j_south", "parking"]
+          }
+        ]
+      },
+      {
+        id: "q7",
+        title: "CP 7/8: หน้าพิพิธภัณฑ์ → วิหารฯ (ถามระยะทาง)",
+        startNode: "museum",
+        targetNode: "wihan",
+        isBoss: false,
+        promptEn: "Is the Viharn far from the museum?",
+        promptTh: "วิหารอยู่ไกลจากพิพิธภัณฑ์ไหมครับ?",
+        hintTh: "อยู่ใกล้มากครับ แค่เดินตรงขึ้นไปที่ทางแยกแล้วเลี้ยวซ้ายข้ามสะพานพญานาคก็ถึงเลย",
+        lesson: {
+          pattern: "No, it's close! Just go straight and turn left.",
+          thai: "ไม่ไกลครับ อยู่ใกล้ๆ แค่เดินตรงไปแล้วเลี้ยวซ้าย",
+          pronounce: "โน, อิทส์ โคลส! จัสท์ โก สเตรท แอนด์ เทิร์น เลฟท์"
+        },
+        choices: [
+          {
+            en: "No, it's close! Just go straight and turn left.",
+            th: "ไม่ไกลครับ อยู่ใกล้ๆ แค่เดินตรงไปแล้วเลี้ยวซ้าย",
+            phonetic: "โน, อิทส์ โคลส! จัสท์ โก สเตรท แอนด์ เทิร์น เลฟท์",
+            keywords: ["close", "straight", "left"],
+            isCorrect: true,
+            path: ["museum", "j_museum", "t_junction", "bridge_east", "wihan"]
+          },
+          {
+            en: "Yes, go back south to the parking lot.",
+            th: "ไกลครับ เดินย้อนลงใต้ไปที่จอดรถเลย",
+            phonetic: "เยส, โก แบ็ค เซาท์ ทู เดอะ พาร์ค-กิ้ง ล็อท",
+            keywords: ["back", "south", "parking"],
+            isCorrect: false,
+            path: ["museum", "j_museum", "j_south", "parking"],
+            wrongBubble: "Huh? I'm back at the parking lot!",
+            trap: "วิหารอยู่ใกล้มากครับ ฝรั่งเดินย้อนกลับมาที่จอดรถแล้ว เรียกเขาเดินขึ้นเหนือไปข้ามสะพานกัน!",
+            recoveryChoices: [
+              {
+                en: "Sorry! Go back north past the museum, then turn left across the bridge.",
+                th: "ขอโทษครับ! เดินย้อนขึ้นเหนือผ่านพิพิธภัณฑ์ แล้วเลี้ยวซ้ายข้ามสะพานครับ",
+                phonetic: "ซอร์-รี่! โก แบ็ค นอร์ท พาสท์ เดอะ มิว-เซียม, เด็น เทิร์น เลฟท์ อะ-ครอส เดอะ บริดจ์",
+                keywords: ["sorry", "north", "museum", "left", "bridge"],
+                isCorrect: true,
+                path: ["parking", "j_south", "j_museum", "t_junction", "bridge_east", "wihan"]
+              },
+              {
+                en: "Go left into the restroom.",
+                th: "ไปทางซ้ายเข้าห้องน้ำ",
+                phonetic: "โก เลฟท์ อิน-ทู เดอะ เรสท์-รูม",
+                keywords: ["left", "restroom"],
+                isCorrect: false,
+                path: ["parking", "j_south", "restroom"],
+                wrongBubble: "Wait, this is the restroom!"
+              }
+            ]
+          },
+          {
+            en: "Go straight and turn right into the village.",
+            th: "เดินตรงไปแล้วเลี้ยวขวาเข้าหมู่บ้าน",
+            phonetic: "โก สเตรท แอนด์ เทิร์น ไรท์ อิน-ทู เดอะ วิล-เลจ",
+            keywords: ["straight", "right", "village"],
+            isCorrect: false,
+            path: ["museum", "j_museum", "t_junction", "east_road"],
+            wrongBubble: "Oops, I went into the village!",
+            trap: "ฝรั่งเลี้ยวขวาเข้าหมู่บ้านไปแล้วครับ เรียกเขากลับมาเดินตรงข้ามสะพานไปเลย!",
+            recoveryChoices: [
+              {
+                en: "Turn back and go south to the parking lot.",
+                th: "ย้อนกลับแล้วลงใต้ไปที่จอดรถ",
+                phonetic: "เทิร์น แบ็ค แอนด์ โก เซาท์ ทู เดอะ พาร์ค-กิ้ง ล็อท",
+                keywords: ["back", "south", "parking"],
+                isCorrect: false,
+                path: ["east_road", "t_junction", "j_south", "parking"],
+                wrongBubble: "That's the parking lot!"
+              },
+              {
+                en: "Sorry! Turn back and walk straight across the bridge.",
+                th: "ขอโทษครับ! เดินย้อนกลับแล้วเดินตรงข้ามสะพานไปเลยครับ",
+                phonetic: "ซอร์-รี่! เทิร์น แบ็ค แอนด์ วอล์ค สเตรท อะ-ครอส เดอะ บริดจ์",
+                keywords: ["sorry", "back", "straight", "bridge"],
+                isCorrect: true,
+                path: ["east_road", "t_junction", "bridge_east", "wihan"]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        id: "q8",
+        title: "CP 8/8 (BOSS): ห้องน้ำ → วิหารเทพวิทยาคม",
+        startNode: "restroom",
+        targetNode: "wihan",
+        isBoss: true,
+        promptEn: "Can you guide me from the restroom to Viharn Thep Witthayakhom?",
+        promptTh: "ช่วยบอกทางจากห้องน้ำไปวิหารเทพวิทยาคมหน่อยครับ?",
+        hintTh: "ด่านบอส! ออกจากห้องน้ำเลี้ยวซ้ายเดินตรงขึ้นเหนือผ่านพิพิธภัณฑ์ ถึงทางแยกแล้วเลี้ยวซ้ายข้ามสะพานพญานาคครับ",
+        lesson: {
+          pattern: "Go straight past the museum, turn left at the intersection, and cross the bridge.",
+          thai: "เดินตรงขึ้นไปผ่านพิพิธภัณฑ์ เลี้ยวซ้ายที่ทางแยก แล้วข้ามสะพานครับ",
+          pronounce: "โก สเตรท พาสท์ เดอะ มิว-เซียม, เทิร์น เลฟท์ แอท เดอะ อิน-เทอร์-เซค-ชัน, แอนด์ ครอส เดอะ บริดจ์"
+        },
+        choices: [
+          {
+            en: "Go straight across the road to the parking lot.",
+            th: "เดินตรงข้ามถนนไปที่จอดรถ",
+            phonetic: "โก สเตรท อะ-ครอส เดอะ โรด ทู เดอะ พาร์ค-กิ้ง ล็อท",
+            keywords: ["straight", "across", "parking"],
+            isCorrect: false,
+            path: ["restroom", "j_south", "parking"],
+            wrongBubble: "Wait, this is the parking lot!",
+            trap: "ฝรั่งข้ามถนนไปที่จอดรถแล้วครับ ช่วยบอกทางจากที่จอดรถขึ้นไปข้ามสะพานหน่อย!",
+            recoveryChoices: [
+              {
+                en: "Sorry! Go out to the main road, turn right north, and turn left at the bridge.",
+                th: "ขอโทษครับ! ออกไปถนนหลัก เลี้ยวขวาขึ้นเหนือ แล้วเลี้ยวซ้ายที่สะพานครับ",
+                phonetic: "ซอร์-รี่! โก เอาท์ ทู เดอะ เมน โรด, เทิร์น ไรท์ นอร์ท, แอนด์ เทิร์น เลฟท์ แอท เดอะ บริดจ์",
+                keywords: ["sorry", "road", "right", "left", "bridge"],
+                isCorrect: true,
+                path: ["parking", "j_south", "j_museum", "t_junction", "bridge_east", "wihan"]
+              },
+              {
+                en: "Go back to the restroom.",
+                th: "เดินกลับไปที่ห้องน้ำ",
+                phonetic: "โก แบ็ค ทู เดอะ เรสท์-รูม",
+                keywords: ["back", "restroom"],
+                isCorrect: false,
+                path: ["parking", "j_south", "restroom"],
+                wrongBubble: "Back at the restroom!"
+              }
+            ]
+          },
+          {
+            en: "Go straight past the museum, turn left at the intersection, and cross the bridge.",
+            th: "เดินตรงขึ้นไปผ่านพิพิธภัณฑ์ เลี้ยวซ้ายที่ทางแยก แล้วข้ามสะพานครับ",
+            phonetic: "โก สเตรท พาสท์ เดอะ มิว-เซียม, เทิร์น เลฟท์ แอท เดอะ อิน-เทอร์-เซค-ชัน, แอนด์ ครอส เดอะ บริดจ์",
+            keywords: ["straight", "museum", "left", "bridge"],
+            isCorrect: true,
+            path: ["restroom", "j_south", "j_museum", "t_junction", "bridge_east", "wihan"]
+          },
+          {
+            en: "Go straight all the way to the Ubosot.",
+            th: "เดินตรงยาวขึ้นไปที่อุโบสถ",
+            phonetic: "โก สเตรท ออล เดอะ เวย์ ทู เดอะ อุ-โบ-สถ",
+            keywords: ["straight", "ubosot"],
+            isCorrect: false,
+            path: ["restroom", "j_south", "j_museum", "t_junction", "j_ubosot", "ubosot"],
+            wrongBubble: "Nice Ubosot, but where is the Viharn?",
+            trap: "ฝรั่งเดินเลยขึ้นไปถึงอุโบสถแล้วครับ เรียกเขาเดินย้อนลงใต้มานิดหน่อยแล้วเลี้ยวขวาข้ามสะพานเลย!",
+            recoveryChoices: [
+              {
+                en: "Walk back south all the way to the parking lot.",
+                th: "เดินย้อนลงใต้ยาวไปถึงที่จอดรถ",
+                phonetic: "วอล์ค แบ็ค เซาท์ ออล เดอะ เวย์ ทู เดอะ พาร์ค-กิ้ง ล็อท",
+                keywords: ["back", "south", "parking"],
+                isCorrect: false,
+                path: ["ubosot", "j_ubosot", "t_junction", "j_south", "parking"],
+                wrongBubble: "Too far south! I'm at the parking lot!"
+              },
+              {
+                en: "Sorry! Walk back south a little, then turn right across the Naga bridge.",
+                th: "ขอโทษครับ! เดินย้อนลงใต้มานิดหน่อย แล้วเลี้ยวขวาข้ามสะพานพญานาคครับ",
+                phonetic: "ซอร์-รี่! วอล์ค แบ็ค เซาท์ อะ ลิท-เทิล, เด็น เทิร์น ไรท์ อะ-ครอส เดอะ นา-ก้า บริดจ์",
+                keywords: ["sorry", "back", "south", "right", "bridge"],
+                isCorrect: true,
+                path: ["ubosot", "j_ubosot", "t_junction", "bridge_east", "wihan"]
+              }
+            ]
+          }
+        ]
+      }
+    ];
+
+    const DEMO_LEADERBOARD = [
+      { nickname: "พี่สมชาย", institution: "สกร.อำเภอด่านขุนทด", avatarType: "preset", avatarData: "novice",   score: 1130, cleared: 8, sttPasses: 7, plays: 2 },
+      { nickname: "น้องฟ้า",   institution: "นักศึกษา/ชาวบ้าน",     avatarType: "preset", avatarData: "acolyte",  score: 1010, cleared: 8, sttPasses: 6, plays: 1 },
+      { nickname: "ป้ามาลี",   institution: "อสม./ผู้นำชุมชน",      avatarType: "preset", avatarData: "merchant", score: 880,  cleared: 8, sttPasses: 4, plays: 2 },
+      { nickname: "น้องบีม",   institution: "สกร.อำเภอด่านขุนทด", avatarType: "preset", avatarData: "ranger",   score: 760,  cleared: 7, sttPasses: 3, plays: 1 }
+    ];
+
+    /* =========================================================================
+       3. STATE & PER-STAGE HIGH SCORE STORAGE (MAX 1,200 Z)
+       ========================================================================= */
+
+    const STORAGE_KEY = "wat_ban_rai_dynamic_quest_v2";
+    const SHEETS_URL_KEY = "wat_ban_rai_sheets_url";
+    const WIHAN_PHOTO_KEY = "wat_ban_rai_wihan_photo_v2";
+    const MAP_BG_KEY = "wat_ban_rai_custom_map_bg_v2";
+    const VOICE_URI_KEY = "wat_ban_rai_voice_uri";
+
+    function createEmptyStageRecords() {
+      return SCENARIOS.map(() => ({
+        cleared: false,
+        bestNavScore: 0,    // 100 (3★), 80 (2★ recovery), 50 (1★ reveal)
+        stars: 0,
+        bestSpeakBonus: 0,  // 50 if passed STT on this stage
+        recovered: false
+      }));
+    }
+
+    let state = {
+      profile: {
+        nickname: "",
+        institution: "สกร.อำเภอด่านขุนทด",
+        avatarType: "preset",
+        avatarData: "novice"
+      },
+      currentIndex: 0,
+      stageRecords: createEmptyStageRecords(),
+      recoveryCount: 0,
+      playCount: 1,
+      muted: false,
+      showChoiceTh: true,
+      previousScreen: "start",
+      sheetsSynced: false
+    };
+
+    // Per-run stage state (resets each time a stage starts)
+    let stageSession = {
+      inRecovery: false,
+      wrongChoiceObj: null,
+      recoveryAttempts: 0,
+      spokeThisStage: false,
+      activeLessonPattern: ""
+    };
+
+    // Pending Speak-to-Guide Modal Payload
+    let pendingSpeakTask = null;
+
+    let wihanPhotoImg = null;
+    let customMapBgImg = null;
+    let selectedVoice = null;
+    let availableEnVoices = [];
+    let isSpeakingTTS = false;
+    let lastBubbleRect = null;
+    let sheetsLeaderboardCache = null;
+
+    // Canvas & Animation
+    let canvas, ctx;
+    let frameTick = 0;
+    let npc = { x: 0.85, y: 0.64, facing: -1, bobPhase: 0, bubblePop: 0, speechBubble: "", emote: "", emoteTimer: 0 };
+    let activePath = [];
+    let activePathStyle = "suspense";
+    let isAnimating = false;
+    let animPoints = [];
+    let animProgress = 0;
+    let animOnComplete = null;
+    let dustParticles = [];
+    let floatingTexts = [];
+
+    function getTotalBestScore() {
+      return state.stageRecords.reduce((sum, r) => sum + r.bestNavScore + r.bestSpeakBonus, 0);
+    }
+    function getClearedCount() {
+      return state.stageRecords.filter(r => r.cleared).length;
+    }
+    function getSpeakingPassCount() {
+      return state.stageRecords.filter(r => r.bestSpeakBonus > 0).length;
+    }
+    function getBadgeRank(score) {
+      if (score >= 1050) return "WAT BAN RAI MASTER GUIDE";
+      if (score >= 800)  return "BRAVE GUIDE";
+      if (score >= 500)  return "ROUTE EXPLORER";
+      return "WAT BAN RAI NOVICE";
+    }
+
+    /* =========================================================================
+       4. IMAGE LOADING (LOCAL GITHUB FOLDER OR GOOGLE DRIVE FALLBACK)
+       ========================================================================= */
+
+    function getDriveImageUrls(fileId) {
+      return [
+        `https://lh3.googleusercontent.com/d/${fileId}=w1600`,
+        `https://drive.google.com/thumbnail?id=${fileId}&sz=w1600`,
+        `https://drive.google.com/uc?export=view&id=${fileId}`
+      ];
+    }
+
+    function loadImageWithFallback(urls, onSuccess, onFail) {
+      let idx = 0;
+      const tryNext = () => {
+        if (idx >= urls.length) { if (onFail) onFail(); return; }
+        const url = urls[idx++];
+        const img = new Image();
+        img.referrerPolicy = "no-referrer";
+        img.onload = () => onSuccess(img, url);
+        img.onerror = () => tryNext();
+        img.src = url;
+      };
+      tryNext();
+    }
+
+    window.onload = function () {
+      canvas = document.getElementById("mapCanvas");
+      ctx = canvas.getContext("2d");
+
+      renderPresetAvatars();
+      renderWarmupVocab();
+      loadSheetsUrlUI();
+      loadSavedWihanPhoto();
+      loadSavedMapBgPhoto();
+      initClearVoiceEngine();
+      checkSavedState();
+      updateAvatarDisplays();
+      resizeCanvas();
+
+      window.addEventListener("resize", resizeCanvas);
+      requestAnimationFrame(gameLoop);
+    };
+
+    function loadSavedMapBgPhoto() {
+      try {
+        const saved = localStorage.getItem(MAP_BG_KEY);
+        if (saved) {
+          const img = new Image();
+          img.onload = () => {
+            customMapBgImg = img;
+            updateMapBgModalPreview(saved);
+            document.getElementById("emptyMapPrompt")?.classList.add("hidden");
+            drawMap();
+          };
+          img.src = saved;
+          return;
+        }
+      } catch (e) {}
+
+      const urls = [];
+      if (IMAGE_CONFIG.LOCAL_SCENE_SRC) urls.push(IMAGE_CONFIG.LOCAL_SCENE_SRC);
+      if (IMAGE_CONFIG.DRIVE_SCENE_ID) urls.push(...getDriveImageUrls(IMAGE_CONFIG.DRIVE_SCENE_ID));
+
+      if (urls.length) {
+        loadImageWithFallback(urls, (img, loadedUrl) => {
+          customMapBgImg = img;
+          updateMapBgModalPreview(loadedUrl);
+          document.getElementById("emptyMapPrompt")?.classList.add("hidden");
+          drawMap();
+        });
+      }
+    }
+
+    function loadSavedWihanPhoto() {
+      try {
+        const saved = localStorage.getItem(WIHAN_PHOTO_KEY);
+        if (saved) {
+          applyWihanArtworkUI(saved);
+          const img = new Image();
+          img.onload = () => { wihanPhotoImg = img; drawMap(); };
+          img.src = saved;
+          return;
+        }
+      } catch (e) {}
+
+      const urls = [];
+      if (IMAGE_CONFIG.LOCAL_BANNER_SRC) urls.push(IMAGE_CONFIG.LOCAL_BANNER_SRC);
+      if (IMAGE_CONFIG.DRIVE_BANNER_ID) urls.push(...getDriveImageUrls(IMAGE_CONFIG.DRIVE_BANNER_ID));
+
+      if (urls.length) {
+        loadImageWithFallback(urls, (img, loadedUrl) => {
+          wihanPhotoImg = img;
+          applyWihanArtworkUI(loadedUrl);
+          drawMap();
+        });
+      }
+    }
+
+    function updateMapBgModalPreview(url) {
+      const box = document.getElementById("mapBgModalPreview");
+      const resetBtn = document.getElementById("btnResetMapBg");
+      if (!box) return;
+      if (url) {
+        box.innerHTML = `<img src="${url}" alt="Map BG" class="w-full h-full object-cover" />`;
+        resetBtn?.classList.remove("hidden");
+      } else {
+        box.innerHTML = `<span class="text-xs text-slate-400">ยังไม่ได้ใส่ภาพฉากแผนที่</span>`;
+        resetBtn?.classList.add("hidden");
+      }
+    }
+
+    function applyWihanArtworkUI(dataUrl) {
+      const heroImg = document.getElementById("heroArtworkImg");
+      const heroSvg = document.getElementById("heroLowPolySvg");
+      const heroOverlay = document.getElementById("heroOverlayTitle");
+      const gameBannerBox = document.getElementById("gameBannerContainer");
+      const gameImg = document.getElementById("gameArtworkImg");
+      const gameSvg = document.getElementById("gameDefaultBannerSvg");
+      const gameOverlay = document.getElementById("gameBannerOverlayTitle");
+      const certImg = document.getElementById("certBannerImg");
+
+      if (dataUrl) {
+        heroImg?.setAttribute("src", dataUrl); heroImg?.classList.remove("hidden");
+        heroSvg?.classList.add("hidden");
+        heroOverlay?.classList.add("hidden");
+        gameBannerBox?.classList.remove("h-24", "sm:h-28");
+        gameBannerBox?.classList.add("aspect-[16/9]", "max-h-56");
+        gameImg?.setAttribute("src", dataUrl); gameImg?.classList.remove("hidden");
+        gameSvg?.classList.add("hidden");
+        gameOverlay?.classList.add("hidden");
+        certImg?.setAttribute("src", dataUrl); certImg?.classList.remove("hidden");
+      } else {
+        heroImg?.classList.add("hidden");
+        heroSvg?.classList.remove("hidden");
+        heroOverlay?.classList.remove("hidden");
+        gameBannerBox?.classList.add("h-24", "sm:h-28");
+        gameBannerBox?.classList.remove("aspect-[16/9]", "max-h-56");
+        gameImg?.classList.add("hidden");
+        gameSvg?.classList.remove("hidden");
+        gameOverlay?.classList.remove("hidden");
+        certImg?.classList.add("hidden");
+      }
+      updateWihanModalPreview(dataUrl);
+    }
+
+    function updateWihanModalPreview(url) {
+      const box = document.getElementById("wihanModalPreview");
+      const resetBtn = document.getElementById("btnResetWihanPhoto");
+      if (!box) return;
+      if (url) {
+        box.innerHTML = `<img src="${url}" alt="Banner" class="w-full h-full object-cover" />`;
+        resetBtn?.classList.remove("hidden");
+      } else {
+        box.innerHTML = `<span class="text-5xl">🛕</span>`;
+        resetBtn?.classList.add("hidden");
+      }
+    }
+
+    function openWihanModal() { document.getElementById("wihanModal").classList.remove("hidden"); }
+    function closeWihanModal() { document.getElementById("wihanModal").classList.add("hidden"); }
+
+    function handleBannerDragOver(e) { e.preventDefault(); document.getElementById("heroBannerDropzone")?.classList.add("ring-4", "ring-amber-300"); }
+    function handleBannerDragLeave(e) { e.preventDefault(); document.getElementById("heroBannerDropzone")?.classList.remove("ring-4", "ring-amber-300"); }
+    function handleBannerDrop(e) {
+      e.preventDefault();
+      document.getElementById("heroBannerDropzone")?.classList.remove("ring-4", "ring-amber-300");
+      const file = e.dataTransfer?.files?.[0];
+      if (file && file.type.startsWith("image/")) processBannerFile(file);
+    }
+    function handleWihanPhotoUpload(e) { const f = e.target.files?.[0]; if (f) processBannerFile(f); }
+    function processBannerFile(file) {
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        const img = new Image();
+        img.onload = () => {
+          const scale = Math.min(1, 1280 / img.width);
+          const off = document.createElement("canvas");
+          off.width = Math.round(img.width * scale);
+          off.height = Math.round(img.height * scale);
+          off.getContext("2d").drawImage(img, 0, 0, off.width, off.height);
+          const dataUrl = off.toDataURL("image/jpeg", 0.90);
+          try { localStorage.setItem(WIHAN_PHOTO_KEY, dataUrl); } catch (err) {}
+          wihanPhotoImg = img;
+          applyWihanArtworkUI(dataUrl);
+          closeWihanModal();
+          showToast("อัปเดตภาพแบนเนอร์เรียบร้อยแล้ว!");
+        };
+        img.src = ev.target.result;
+      };
+      reader.readAsDataURL(file);
+    }
+    function resetWihanPhoto() {
+      localStorage.removeItem(WIHAN_PHOTO_KEY);
+      wihanPhotoImg = null;
+      applyWihanArtworkUI(null);
+      loadSavedWihanPhoto();
+      showToast("กลับไปใช้ภาพแบนเนอร์ค่าเริ่มต้นแล้ว");
+    }
+
+    function handleMapDragOver(e) { e.preventDefault(); document.getElementById("mapDropzone")?.classList.add("ring-4", "ring-emerald-400"); }
+    function handleMapDragLeave(e) { e.preventDefault(); document.getElementById("mapDropzone")?.classList.remove("ring-4", "ring-emerald-400"); }
+    function handleMapDrop(e) {
+      e.preventDefault();
+      document.getElementById("mapDropzone")?.classList.remove("ring-4", "ring-emerald-400");
+      const file = e.dataTransfer?.files?.[0];
+      if (file && file.type.startsWith("image/")) processMapSceneFile(file);
+    }
+    function handleMapBgUpload(e) { const f = e.target.files?.[0]; if (f) processMapSceneFile(f); }
+    function processMapSceneFile(file) {
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        const img = new Image();
+        img.onload = () => {
+          const scale = Math.min(1, 1080 / img.width);
+          const off = document.createElement("canvas");
+          off.width = Math.round(img.width * scale);
+          off.height = Math.round(img.height * scale);
+          off.getContext("2d").drawImage(img, 0, 0, off.width, off.height);
+          const dataUrl = off.toDataURL("image/jpeg", 0.92);
+          try { localStorage.setItem(MAP_BG_KEY, dataUrl); } catch (err) {}
+          customMapBgImg = img;
+          updateMapBgModalPreview(dataUrl);
+          document.getElementById("emptyMapPrompt")?.classList.add("hidden");
+          drawMap();
+          closeWihanModal();
+          showToast("อัปเดตภาพฉากแผนที่เรียบร้อยแล้ว!");
+        };
+        img.src = ev.target.result;
+      };
+      reader.readAsDataURL(file);
+    }
+    function resetMapBgPhoto() {
+      localStorage.removeItem(MAP_BG_KEY);
+      customMapBgImg = null;
+      loadSavedMapBgPhoto();
+      showToast("กลับไปใช้ภาพฉากแผนที่ค่าเริ่มต้นแล้ว");
+    }
+
+    /* =========================================================================
+       5. CLEAR VOICE ENGINE (WEB SPEECH API TTS & LENIENT STT)
+       ========================================================================= */
+
+    function initClearVoiceEngine() {
+      if (!("speechSynthesis" in window)) return;
+      const loadVoices = () => {
+        const all = window.speechSynthesis.getVoices() || [];
+        const noveltyRegex = /albert|bad news|bahh|bells|boing|bubbles|cellos|fred|good news|hysterical|junior|organ|princess|ralph|trinoids|whisper|zarvox|espeak/i;
+        availableEnVoices = all.filter(v => /^en[-_]/i.test(v.lang) && !noveltyRegex.test(v.name));
+        if (!availableEnVoices.length) availableEnVoices = all.filter(v => /^en/i.test(v.lang));
+
+        const scoreVoice = (v) => {
+          let s = 0;
+          if (/natural|online|enhanced|premium|neural/i.test(v.name)) s += 50;
+          if (/google us english|samantha|ava|allison|aria|jenny|guy|daniel|karen|serena|moira/i.test(v.name)) s += 40;
+          if (/en-US/i.test(v.lang)) s += 15;
+          else if (/en-GB|en-AU/i.test(v.lang)) s += 10;
+          if (!v.localService) s += 8;
+          return s;
+        };
+        availableEnVoices.sort((a, b) => scoreVoice(b) - scoreVoice(a));
+
+        const savedUri = localStorage.getItem(VOICE_URI_KEY);
+        selectedVoice = availableEnVoices.find(v => v.voiceURI === savedUri) || availableEnVoices[0] || null;
+
+        const sel = document.getElementById("voiceSelect");
+        if (sel) {
+          sel.innerHTML = availableEnVoices.length
+            ? availableEnVoices.map(v => `<option value="${v.voiceURI}" ${selectedVoice && v.voiceURI === selectedVoice.voiceURI ? "selected" : ""}>${v.name} (${v.lang})</option>`).join("")
+            : `<option value="">ใช้เสียงมาตรฐานของเครื่อง (en-US)</option>`;
+        }
+      };
+      loadVoices();
+      window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+
+    function handleVoiceChange() {
+      const sel = document.getElementById("voiceSelect");
+      if (!sel) return;
+      localStorage.setItem(VOICE_URI_KEY, sel.value);
+      selectedVoice = availableEnVoices.find(v => v.voiceURI === sel.value) || availableEnVoices[0] || null;
+      showToast("เปลี่ยนเสียงพูดภาษาอังกฤษเรียบร้อยแล้ว!");
+    }
+
+    function toggleMute() {
+      state.muted = !state.muted;
+      const btn = document.getElementById("btnMute");
+      if (btn) btn.textContent = state.muted ? "🔇" : "🔊";
+      if (state.muted && "speechSynthesis" in window) window.speechSynthesis.cancel();
+      showToast(state.muted ? "ปิดเสียงแล้ว" : "เปิดเสียงแล้ว");
+    }
+
+    function speakText(text, rate = 0.92) {
+      if (state.muted) return;
+      if (!("speechSynthesis" in window)) return;
+      try {
+        window.speechSynthesis.cancel();
+        setTimeout(() => {
+          const u = new SpeechSynthesisUtterance(text);
+          u.lang = selectedVoice ? selectedVoice.lang : "en-US";
+          if (selectedVoice) u.voice = selectedVoice;
+          u.rate = rate;
+          u.pitch = 1.0;
+          u.onstart = () => { isSpeakingTTS = true; };
+          u.onend = () => { isSpeakingTTS = false; };
+          u.onerror = () => { isSpeakingTTS = false; };
+          window.speechSynthesis.speak(u);
+        }, 55);
+      } catch (e) { isSpeakingTTS = false; }
+    }
+
+    function playPromptAudio(rate = 0.92) {
+      const sc = SCENARIOS[state.currentIndex];
+      if (!sc) return;
+      if (stageSession.inRecovery && stageSession.wrongChoiceObj) {
+        speakText(stageSession.wrongChoiceObj.wrongBubble, rate);
+      } else {
+        speakText(sc.promptEn, rate);
+      }
+    }
+
+    function playLessonPhraseAudio() {
+      if (stageSession.activeLessonPattern) speakText(stageSession.activeLessonPattern, 0.88);
+    }
+
+    /* =========================================================================
+       6. SPEAK-TO-GUIDE MODAL WORKFLOW (CHOOSE -> SPEAK 1x -> WALK)
+       ========================================================================= */
+
+    function openSpeakGuideModal(task) {
+      pendingSpeakTask = task; // { en, th, phonetic, keywords, isRecovery, onDone }
+
+      document.getElementById("sgModalTitle").innerHTML = task.isRecovery
+        ? `<span>🔄</span> <span>ลองพูดเรียกฝรั่งให้เดินกลับมา 1 ครั้ง!</span>`
+        : `<span>🗣️</span> <span>ลองพูดตามเสียงนี้ 1 ครั้ง เพื่อบอกทางฝรั่ง!</span>`;
+
+      document.getElementById("sgModalSubtitle").textContent = task.isRecovery
+        ? "ฝึกใช้ประโยคแก้สถานการณ์จริง พูดแล้วฝรั่งจะเดินย้อนกลับมาตามทางที่คุณบอกครับ"
+        : "ฟังเสียงต้นแบบแล้วกดปุ่มไมค์ลองพูดตาม 1 ครั้ง (พูดผ่านรับโบนัส +50 Z)";
+
+      document.getElementById("sgEnText").textContent = task.en;
+      document.getElementById("sgThText").textContent = task.th;
+      document.getElementById("sgPhoneticText").textContent = `คำอ่าน: ${task.phonetic || "-"}`;
+
+      const micBtn = document.getElementById("btnSgMic");
+      micBtn.disabled = false;
+      micBtn.classList.remove("mic-listening");
+      document.getElementById("btnSgMicLabel").textContent = "กดแล้วพูดตาม 1 ครั้ง";
+
+      document.getElementById("sgSttFeedback").classList.add("hidden");
+      document.getElementById("btnSgProceed").classList.add("hidden");
+      document.getElementById("btnSgSkip").classList.remove("hidden");
+
+      document.getElementById("speakGuideModal").classList.remove("hidden");
+
+      if (!state.muted) {
+        setTimeout(() => speakText(task.en, 0.90), 220);
+      }
+    }
+
+    function replaySpeakGuideAudio(rate) {
+      if (pendingSpeakTask) speakText(pendingSpeakTask.en, rate);
+    }
+
+    function startSpeakGuideSTT() {
+      if (!pendingSpeakTask) return;
+      const SpeechRec = window.SpeechRecognition || window.webkitSpeechRecognition;
+      const fb = document.getElementById("sgSttFeedback");
+      const btn = document.getElementById("btnSgMic");
+      const label = document.getElementById("btnSgMicLabel");
+
+      if (!SpeechRec) {
+        fb.className = "text-xs sm:text-sm text-center p-2.5 rounded-xl bg-amber-900/80 text-amber-100 border border-amber-400";
+        fb.textContent = "เบราว์เซอร์นี้ไม่รองรับไมโครโฟน (แนะนำเปิดใน Chrome/Safari) กดปุ่มข้ามด้านล่างเพื่อให้ฝรั่งเดินได้เลยครับ";
+        fb.classList.remove("hidden");
+        return;
+      }
+
+      try {
+        if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+        const recognition = new SpeechRec();
+        recognition.lang = "en-US";
+        recognition.interimResults = false;
+        recognition.maxAlternatives = 3;
+
+        btn.disabled = true;
+        btn.classList.add("mic-listening");
+        label.textContent = "กำลังฟังเสียงของคุณ... พูดได้เลย!";
+        fb.className = "text-xs sm:text-sm text-center p-2.5 rounded-xl bg-sky-900/70 text-sky-100 border border-sky-400";
+        fb.textContent = "🎤 พูดประโยคภาษาอังกฤษด้านบนได้เลยครับ...";
+        fb.classList.remove("hidden");
+
+        recognition.onresult = (event) => {
+          const transcripts = Array.from(event.results[0]).map(r => r.transcript.toLowerCase());
+          const bestText = transcripts[0] || "";
+          const keywords = pendingSpeakTask.keywords || [];
+          // Lenient Mode: matches any keyword OR any clear English speech (>= 2 chars)
+          const matched = keywords.some(kw => transcripts.some(t => t.includes(kw.toLowerCase()))) || bestText.trim().length >= 3;
+
+          if (matched) {
+            stageSession.spokeThisStage = true;
+            playFanfareSFX();
+            fb.className = "text-xs sm:text-sm text-center p-2.5 rounded-xl bg-emerald-900/90 text-emerald-100 border border-emerald-400 font-bold";
+            fb.textContent = `🎉 เยี่ยมมาก! ฝรั่งได้ยินว่า "${bestText}" (ปลดล็อกโบนัสพูด +50 Z!)`;
+            document.getElementById("btnSgProceed").classList.remove("hidden");
+            document.getElementById("btnSgSkip").classList.add("hidden");
+          } else {
+            fb.className = "text-xs sm:text-sm text-center p-2.5 rounded-xl bg-amber-900/80 text-amber-100 border border-amber-400";
+            fb.textContent = `ได้ยินเสียงแล้ว! ลองพูดอีกครั้ง หรือกดปุ่มด้านล่างเพื่อให้ฝรั่งเดินได้เลยครับ`;
+          }
+        };
+
+        recognition.onerror = () => {
+          fb.className = "text-xs sm:text-sm text-center p-2.5 rounded-xl bg-rose-900/80 text-rose-100 border border-rose-400";
+          fb.textContent = "รับเสียงไมค์ไม่สำเร็จ (อาจเปิดผ่านแชท LINE หรือยังไม่ได้อนุญาตไมค์) สามารถกดข้ามด้านล่างได้เลยครับ";
+        };
+
+        recognition.onend = () => {
+          btn.disabled = false;
+          btn.classList.remove("mic-listening");
+          label.textContent = stageSession.spokeThisStage ? "พูดผ่านแล้ว! (กดฝึกพูดซ้ำได้)" : "กดแล้วพูดตาม 1 ครั้ง";
+        };
+
+        recognition.start();
+      } catch (e) {
+        btn.disabled = false;
+        btn.classList.remove("mic-listening");
+        label.textContent = "กดแล้วพูดตาม 1 ครั้ง";
+        fb.className = "text-xs sm:text-sm text-center p-2.5 rounded-xl bg-rose-900/80 text-rose-100";
+        fb.textContent = "ไม่สามารถเปิดไมค์ได้ กดปุ่มข้ามด้านล่างเพื่อให้ฝรั่งเดินได้เลยครับ";
+        fb.classList.remove("hidden");
+      }
+    }
+
+    function proceedAfterSpeakGuide() {
+      document.getElementById("speakGuideModal").classList.add("hidden");
+      const task = pendingSpeakTask;
+      pendingSpeakTask = null;
+      if (task && typeof task.onDone === "function") {
+        task.onDone();
+      }
+    }
+
+    /* =========================================================================
+       7. GAMEPLAY LOOP (MAIN ROUND + DYNAMIC RECOVERY + PASSPORT REPLAY)
+       ========================================================================= */
+
+    function updateHUD() {
+      const total = SCENARIOS.length;
+      const lvl = Math.min(state.currentIndex + 1, total);
+      document.getElementById("hudNickname").textContent = state.profile.nickname || "ผู้เรียน";
+      document.getElementById("hudInstitution").textContent = state.profile.institution || "";
+      document.getElementById("hudLevel").textContent = `CP ${lvl}/${total}`;
+      document.getElementById("hudScore").textContent = `🏆 ${getTotalBestScore()} / 1200 Z`;
+      document.getElementById("hudExpBar").style.width = `${Math.max(12.5, (getClearedCount() / total) * 100)}%`;
+    }
+
+    function loadScenario(index) {
+      if (index >= SCENARIOS.length) {
+        finishQuestAndShowDashboard();
+        return;
+      }
+
+      state.currentIndex = index;
+      const sc = SCENARIOS[index];
+      stageSession = {
+        inRecovery: false,
+        wrongChoiceObj: null,
+        recoveryAttempts: 0,
+        spokeThisStage: false,
+        activeLessonPattern: sc.lesson.pattern
+      };
+
+      document.getElementById("mapStageTitle").textContent = sc.title;
+      document.getElementById("bossBadge").classList.toggle("hidden", !sc.isBoss);
+      document.getElementById("recoveryModeBadge").classList.add("hidden");
+      document.getElementById("walkStatusBadge").textContent = "แตะคำพูดเพื่อฟังเสียง";
+
+      document.getElementById("promptEnBox").textContent = sc.promptEn;
+      document.getElementById("promptThBox").textContent = sc.promptTh;
+      document.getElementById("promptThBox").classList.remove("hidden");
+
+      document.getElementById("hintBox").classList.add("hidden");
+      document.getElementById("hintBox").textContent = `💡 คำใบ้ (ฟรี ไม่หักคะแนน): ${sc.hintTh}`;
+
+      document.getElementById("walkingBanner").classList.add("hidden");
+      document.getElementById("recoverySection").classList.add("hidden");
+      document.getElementById("revealOfferBox").classList.add("hidden");
+      document.getElementById("lessonBox").classList.add("hidden");
+      document.getElementById("choicesSection").classList.remove("hidden");
+
+      const start = MAP_NODES[sc.startNode];
+      npc = { x: start.x, y: start.y, facing: -1, bobPhase: 0, bubblePop: 0, speechBubble: "", emote: "", emoteTimer: 0 };
+      activePath = [];
+      isAnimating = false;
+
+      updateHUD();
+      renderMainChoices(sc);
+
+      setTimeout(() => { if (!state.muted) playPromptAudio(0.92); }, 320);
+    }
+
+    function retryStageFromStart() {
+      loadScenario(state.currentIndex);
+    }
+
+    function renderMainChoices(sc) {
+      const letters = ["A", "B", "C"];
+      document.getElementById("choicesContainer").innerHTML = sc.choices.map((ch, idx) => `
+        <div class="flex items-stretch gap-2">
+          <button onclick="selectMainChoice(${idx})"
+            class="choice-btn rpg-choice-card flex-1 text-left px-3 py-2.5 rounded-xl flex items-center gap-3">
+            <span class="font-rpg w-8 h-8 rounded-full border-2 border-amber-400 bg-slate-950/80 text-amber-300 font-bold text-sm flex items-center justify-center shrink-0">
+              ${letters[idx]}
+            </span>
+            <div class="flex-1 min-w-0">
+              <div class="text-sm sm:text-base font-bold text-white leading-snug">${ch.en}</div>
+              <div class="choice-th ${state.showChoiceTh ? "" : "hidden"} text-xs sm:text-sm text-emerald-300/95 mt-0.5">
+                ${ch.th}
+              </div>
+            </div>
+          </button>
+          <button onclick="speakText('${ch.en.replace(/'/g, "\\'")}', 0.88)"
+            class="ro-btn bg-slate-800 hover:bg-slate-700 text-sky-300 text-base w-11 rounded-xl flex items-center justify-center shrink-0"
+            title="ฟังเสียงช้อยส์นี้">
+            🔊
+          </button>
+        </div>
+      `).join("");
+    }
+
+    function selectMainChoice(idx) {
+      if (isAnimating) return;
+      const sc = SCENARIOS[state.currentIndex];
+      const choice = sc.choices[idx];
+
+      // Step 1: Open Speak-to-Guide Pop-up (Speak 1x before tourist walks!)
+      openSpeakGuideModal({
+        en: choice.en,
+        th: choice.th,
+        phonetic: choice.phonetic,
+        keywords: choice.keywords,
+        isRecovery: false,
+        onDone: () => executeMainWalk(sc, choice)
+      });
+    }
+
+    function executeMainWalk(sc, choice) {
+      document.getElementById("choicesSection").classList.add("hidden");
+      document.getElementById("recoverySection").classList.add("hidden");
+      document.getElementById("walkingBannerText").innerHTML = `<span class="animate-bounce">🚶‍♂️</span><span>ฝรั่งกำลังเดินตามทางที่คุณบอก... มาลุ้นกันว่าจะถึงไหม!</span>`;
+      document.getElementById("walkingBanner").classList.remove("hidden");
+      document.getElementById("walkStatusBadge").textContent = "กำลังเดินตามทาง...";
+
+      npc.speechBubble = "Okay! Walking that way...";
+      npc.bubblePop = 0;
+      npc.emote = "";
+
+      animateNpcAlongPath(choice.path, () => {
+        document.getElementById("walkingBanner").classList.add("hidden");
+
+        if (choice.isCorrect) {
+          // 1st Try Perfect -> 100 Z (3 Stars)
+          activePathStyle = "correct";
+          npc.speechBubble = "Thank you! I found it!";
+          npc.bubblePop = 0;
+          npc.emote = "heart";
+          npc.emoteTimer = 180;
+          playFanfareSFX();
+          completeStage(sc, 100, 3, false, sc.lesson);
+        } else {
+          // Wrong Arrival -> Enter Dynamic Recovery Mode!
+          activePathStyle = "wrong";
+          npc.speechBubble = choice.wrongBubble || "Huh? Where am I?";
+          npc.bubblePop = 0;
+          npc.emote = "sweat";
+          npc.emoteTimer = 220;
+          playOopsSFX();
+          enterDynamicRecovery(sc, choice);
+        }
+      });
+    }
+
+    function enterDynamicRecovery(sc, wrongChoice) {
+      stageSession.inRecovery = true;
+      stageSession.wrongChoiceObj = wrongChoice;
+      stageSession.recoveryAttempts = 0;
+
+      document.getElementById("recoveryModeBadge").classList.remove("hidden");
+      document.getElementById("walkStatusBadge").textContent = "หลงทาง! ช่วยพากลับทางหน่อย";
+      document.getElementById("promptEnBox").textContent = wrongChoice.wrongBubble;
+      document.getElementById("promptThBox").textContent = wrongChoice.trap;
+      document.getElementById("recoveryReasonText").textContent = wrongChoice.trap;
+      document.getElementById("revealOfferBox").classList.add("hidden");
+
+      const letters = ["1", "2"];
+      document.getElementById("recoveryChoicesContainer").innerHTML = wrongChoice.recoveryChoices.map((rc, idx) => `
+        <div class="flex items-stretch gap-2">
+          <button onclick="selectRecoveryChoice(${idx})"
+            class="rpg-recovery-card flex-1 text-left px-3 py-2.5 rounded-xl flex items-center gap-3">
+            <span class="font-rpg w-8 h-8 rounded-full border-2 border-amber-300 bg-amber-500 text-slate-950 font-extrabold text-sm flex items-center justify-center shrink-0">
+              ${letters[idx]}
+            </span>
+            <div class="flex-1 min-w-0">
+              <div class="text-sm sm:text-base font-bold text-white leading-snug">${rc.en}</div>
+              <div class="text-xs sm:text-sm text-amber-200 mt-0.5">${rc.th}</div>
+            </div>
+          </button>
+          <button onclick="speakText('${rc.en.replace(/'/g, "\\'")}', 0.88)"
+            class="ro-btn bg-slate-800 hover:bg-slate-700 text-sky-300 text-base w-11 rounded-xl flex items-center justify-center shrink-0"
+            title="ฟังเสียงประโยคพากลับทาง">
+            🔊
+          </button>
+        </div>
+      `).join("");
+
+      document.getElementById("recoverySection").classList.remove("hidden");
+      if (!state.muted) setTimeout(() => speakText(wrongChoice.wrongBubble, 0.92), 300);
+    }
+
+    function selectRecoveryChoice(idx) {
+      if (isAnimating || !stageSession.wrongChoiceObj) return;
+      const sc = SCENARIOS[state.currentIndex];
+      const recChoice = stageSession.wrongChoiceObj.recoveryChoices[idx];
+
+      // Step 2: Open Speak-to-Guide Pop-up for Recovery Phrase ("Sorry! Turn back...")
+      openSpeakGuideModal({
+        en: recChoice.en,
+        th: recChoice.th,
+        phonetic: recChoice.phonetic,
+        keywords: recChoice.keywords,
+        isRecovery: true,
+        onDone: () => executeRecoveryWalk(sc, recChoice)
+      });
+    }
+
+    function executeRecoveryWalk(sc, recChoice) {
+      stageSession.recoveryAttempts += 1;
+      document.getElementById("recoverySection").classList.add("hidden");
+      document.getElementById("walkingBannerText").innerHTML = `<span class="animate-bounce">🔄</span><span>ฝรั่งกำลังเดินย้อนกลับมาตามทางที่คุณบอก...</span>`;
+      document.getElementById("walkingBanner").classList.remove("hidden");
+      document.getElementById("walkStatusBadge").textContent = "กำลังเดินย้อนกลับ...";
+
+      npc.speechBubble = "Oh! Turning back now!";
+      npc.bubblePop = 0;
+      npc.emote = "";
+
+      animateNpcAlongPath(recChoice.path, () => {
+        document.getElementById("walkingBanner").classList.add("hidden");
+
+        if (recChoice.isCorrect) {
+          // Dynamic Recovery Success -> 80 Z (2 Stars) + Recovery Hero credit!
+          activePathStyle = "correct";
+          npc.speechBubble = "Phew! Thank you for guiding me back!";
+          npc.bubblePop = 0;
+          npc.emote = "heart";
+          npc.emoteTimer = 180;
+          state.recoveryCount += 1;
+          playFanfareSFX();
+          completeStage(sc, 80, 2, true, {
+            pattern: recChoice.en,
+            thai: recChoice.th,
+            pronounce: recChoice.phonetic
+          });
+        } else {
+          // Missed recovery too -> offer retry or reveal (+50 Z)
+          activePathStyle = "wrong";
+          npc.speechBubble = recChoice.wrongBubble || "Still lost!";
+          npc.bubblePop = 0;
+          npc.emote = "sweat";
+          npc.emoteTimer = 180;
+          playOopsSFX();
+
+          // Move tourist back to wrongChoice's end node so recovery choices still match
+          const wrongEndKey = stageSession.wrongChoiceObj.path[stageSession.wrongChoiceObj.path.length - 1];
+          npc.x = MAP_NODES[wrongEndKey].x;
+          npc.y = MAP_NODES[wrongEndKey].y;
+
+          document.getElementById("recoverySection").classList.remove("hidden");
+          const correctRec = stageSession.wrongChoiceObj.recoveryChoices.find(r => r.isCorrect);
+          document.getElementById("trapBreakdownText").textContent =
+            `ประโยคพากลับทางที่ถูกต้องคือ: "${correctRec.en}" (${correctRec.th})`;
+          document.getElementById("revealOfferBox").classList.remove("hidden");
+        }
+      });
+    }
+
+    function revealCorrectAnswer() {
+      const sc = SCENARIOS[state.currentIndex];
+      const correctRec = stageSession.wrongChoiceObj?.recoveryChoices.find(r => r.isCorrect);
+      const walkPath = correctRec ? correctRec.path : sc.choices.find(c => c.isCorrect).path;
+
+      document.getElementById("recoverySection").classList.add("hidden");
+      document.getElementById("walkingBannerText").innerHTML = `<span class="animate-bounce">🔓</span><span>กำลังพาฝรั่งเดินไปยังจุดหมายที่ถูกต้อง...</span>`;
+      document.getElementById("walkingBanner").classList.remove("hidden");
+
+      npc.speechBubble = "Aha! Going the right way now!";
+      npc.bubblePop = 0;
+
+      animateNpcAlongPath(walkPath, () => {
+        document.getElementById("walkingBanner").classList.add("hidden");
+        activePathStyle = "correct";
+        npc.speechBubble = "Got it! Thank you!";
+        npc.bubblePop = 0;
+        npc.emote = "heart";
+        npc.emoteTimer = 180;
+        playFanfareSFX();
+        completeStage(sc, 50, 1, false, sc.lesson);
+      });
+    }
+
+    function completeStage(sc, navScore, stars, wasRecovered, lessonData) {
+      const idx = state.currentIndex;
+      const rec = state.stageRecords[idx];
+      const speakBonus = stageSession.spokeThisStage ? 50 : 0;
+      const prevTotal = rec.bestNavScore + rec.bestSpeakBonus;
+
+      rec.cleared = true;
+      if (navScore > rec.bestNavScore) rec.bestNavScore = navScore;
+      if (stars > rec.stars) rec.stars = stars;
+      if (speakBonus > rec.bestSpeakBonus) rec.bestSpeakBonus = speakBonus;
+      if (wasRecovered) rec.recovered = true;
+
+      const newTotal = rec.bestNavScore + rec.bestSpeakBonus;
+      const gain = newTotal - prevTotal;
+
+      state.sheetsSynced = false;
+      updateHUD();
+      saveState();
+
+      spawnFloatingText(npc.x, npc.y - 0.08, `${navScore + speakBonus} Z!`, "#4ade80");
+      spawnFloatingText(npc.x, npc.y - 0.14, wasRecovered ? "RECOVERY CLEAR!" : "QUEST CLEAR!", "#fde047");
+
+      document.getElementById("recoveryModeBadge").classList.add("hidden");
+      document.getElementById("walkStatusBadge").textContent = "ผ่านด่านเรียบร้อย!";
+
+      const starStr = "⭐".repeat(stars) + "☆".repeat(3 - stars);
+      document.getElementById("lessonTitle").innerHTML = wasRecovered
+        ? `<span>🛡️</span> <span>RECOVERY HERO! พาฝรั่งกลับถึงจุดหมายแล้ว</span>`
+        : stars === 3
+          ? `<span>✨</span> <span>PERFECT! บอกทางแม่นยำในครั้งแรก</span>`
+          : `<span>📖</span> <span>เรียนรู้เส้นทางเรียบร้อย!</span>`;
+
+      document.getElementById("lessonStarsRow").innerHTML =
+        `${starStr} ${stageSession.spokeThisStage ? '<span class="ml-2 text-xs font-bold bg-sky-600 text-white px-2 py-0.5 rounded-full">🎤 พูดผ่าน +50 Z</span>' : '<span class="ml-2 text-xs text-slate-300">(ยังไม่ได้เก็บโบนัสพูด +50 Z)</span>'}`;
+
+      document.getElementById("pointsEarnedBadge").textContent = `สถิติด่านนี้: ${newTotal} / 150 Z`;
+
+      stageSession.activeLessonPattern = lessonData.pattern;
+      document.getElementById("lessonPattern").textContent = lessonData.pattern;
+      document.getElementById("lessonThai").textContent = `แปลว่า: ${lessonData.thai}`;
+      document.getElementById("lessonPronounce").textContent = `คำอ่าน: ${lessonData.pronounce}`;
+
+      const upgNote = document.getElementById("lessonUpgradeNote");
+      if (gain > 0 && prevTotal > 0) {
+        upgNote.textContent = `🎉 ทำลายสถิติเดิมของด่านนี้! อัปเกรดคะแนนเพิ่ม +${gain} Z`;
+        upgNote.classList.remove("hidden");
+      } else if (newTotal < 150) {
+        upgNote.textContent = `💡 เคล็ดลับ: คุณสามารถกด "เล่นด่านนี้ซ้ำ" เพื่อเก็บให้ครบ ⭐⭐⭐ + โบนัสพูด 150 Z ได้ตลอดเวลา!`;
+        upgNote.classList.remove("hidden");
+      } else {
+        upgNote.classList.add("hidden");
+      }
+
+      document.getElementById("lessonBox").classList.remove("hidden");
+    }
+
+    function nextScenario() {
+      loadScenario(state.currentIndex + 1);
+    }
+
+    /* =========================================================================
+       8. WAT BAN RAI PASSPORT (STAGE SELECT MODAL)
+       ========================================================================= */
+
+    function openPassportModal() {
+      document.getElementById("passportTotalScore").textContent = `${getTotalBestScore()} / 1,200 Z`;
+      document.getElementById("passportGrid").innerHTML = SCENARIOS.map((sc, i) => {
+        const r = state.stageRecords[i];
+        const best = r.bestNavScore + r.bestSpeakBonus;
+        const stars = r.cleared ? ("⭐".repeat(r.stars) + "☆".repeat(3 - r.stars)) : "☆☆☆";
+        return `
+          <div class="ro-subpanel p-3 flex items-center justify-between gap-2 ${i === state.currentIndex ? "border-amber-400" : ""}">
+            <div class="min-w-0">
+              <div class="text-xs sm:text-sm font-bold text-white truncate">${sc.title}</div>
+              <div class="flex items-center gap-2 mt-0.5 text-xs">
+                <span>${stars}</span>
+                <span class="${r.bestSpeakBonus > 0 ? "text-emerald-300 font-bold" : "text-slate-400"}">
+                  ${r.bestSpeakBonus > 0 ? "🎤 ผ่านแล้ว" : "🎤 ยังไม่เก็บ"}
+                </span>
+                <span class="font-rpg text-amber-300 font-bold">${best}/150 Z</span>
+              </div>
+            </div>
+            <button onclick="jumpToStage(${i})"
+              class="ro-btn bg-amber-400 text-slate-950 font-extrabold text-xs px-3 py-1.5 rounded-lg shrink-0">
+              ${r.cleared ? "ฝึกซ้ำ" : "เล่นเลย"}
+            </button>
+          </div>
+        `;
+      }).join("");
+      document.getElementById("passportModal").classList.remove("hidden");
+    }
+
+    function closePassportModal() {
+      document.getElementById("passportModal").classList.add("hidden");
+    }
+
+    function jumpToStage(index) {
+      closePassportModal();
+      showScreen("screen-game");
+      loadScenario(index);
+    }
+
+    /* =========================================================================
+       9. UTILITY CONTROLS, PROFILE & GOOGLE SHEETS SYNC
+       ========================================================================= */
+
+    function toggleReveal(type) {
+      if (type === "th") document.getElementById("promptThBox").classList.toggle("hidden");
+    }
+    function showHint() {
+      document.getElementById("hintBox").classList.remove("hidden");
+    }
+    function toggleChoiceTranslations() {
+      state.showChoiceTh = !state.showChoiceTh;
+      document.getElementById("btnChoiceTrans").innerHTML = state.showChoiceTh
+        ? `<span>👁️</span> <span>ซ่อนแปลช้อยส์</span>`
+        : `<span>👁️</span> <span>แสดงแปลช้อยส์</span>`;
+      document.querySelectorAll(".choice-th").forEach(el => el.classList.toggle("hidden", !state.showChoiceTh));
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      if (!el) return;
+      el.textContent = msg;
+      el.classList.remove("hidden");
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.add("hidden"), 3200);
+    }
+
+    function showScreen(screenId) {
+      ["screen-start", "screen-warmup", "screen-game", "screen-dashboard"].forEach(id => {
+        document.getElementById(id).classList.add("hidden");
+      });
+      document.getElementById(screenId).classList.remove("hidden");
+      const container = document.getElementById("appContainer");
+      container.classList.toggle("max-w-[900px]", screenId === "screen-dashboard");
+      container.classList.toggle("max-w-[540px]", screenId !== "screen-dashboard");
+      if (screenId === "screen-game") setTimeout(resizeCanvas, 50);
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function getAvatarHTML(type, data) {
+      if (type === "photo" && data) return `<img src="${data}" alt="avatar" class="w-full h-full object-cover" />`;
+      return (PRESET_AVATARS.find(a => a.id === data) || PRESET_AVATARS[0]).svg;
+    }
+
+    function renderPresetAvatars() {
+      document.getElementById("presetAvatarGrid").innerHTML = PRESET_AVATARS.map(p => `
+        <button type="button" onclick="selectPresetAvatar('${p.id}')" id="preset-${p.id}"
+          class="preset-btn flex flex-col items-center p-1.5 rounded-xl border-2 border-blue-200 bg-white hover:bg-blue-50 transition">
+          <div class="w-10 h-10 rounded-full overflow-hidden border border-blue-900 mb-1">${p.svg}</div>
+          <span class="text-[11px] font-bold text-slate-700 leading-tight">${p.label}</span>
+        </button>
+      `).join("");
+      highlightSelectedPreset();
+    }
+
+    function selectPresetAvatar(id) {
+      state.profile.avatarType = "preset";
+      state.profile.avatarData = id;
+      updateAvatarDisplays();
+      highlightSelectedPreset();
+    }
+
+    function highlightSelectedPreset() {
+      document.querySelectorAll(".preset-btn").forEach(btn => {
+        btn.classList.remove("border-blue-600", "bg-blue-50", "ring-2", "ring-blue-400");
+        btn.classList.add("border-blue-200", "bg-white");
+      });
+      if (state.profile.avatarType === "preset") {
+        const el = document.getElementById(`preset-${state.profile.avatarData}`);
+        if (el) el.classList.add("border-blue-600", "bg-blue-50", "ring-2", "ring-blue-400");
+      }
+    }
+
+    function handlePhotoUpload(e) {
+      const file = e.target.files?.[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        const img = new Image();
+        img.onload = () => {
+          const size = 160;
+          const off = document.createElement("canvas");
+          off.width = size; off.height = size;
+          const minSide = Math.min(img.width, img.height);
+          off.getContext("2d").drawImage(img, (img.width - minSide) / 2, (img.height - minSide) / 2, minSide, minSide, 0, 0, size, size);
+          state.profile.avatarType = "photo";
+          state.profile.avatarData = off.toDataURL("image/jpeg", 0.78);
+          updateAvatarDisplays();
+          highlightSelectedPreset();
+          saveState();
+          showToast("อัปโหลดรูปโปรไฟล์เรียบร้อยแล้ว!");
+        };
+        img.src = ev.target.result;
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function updateAvatarDisplays() {
+      const html = getAvatarHTML(state.profile.avatarType, state.profile.avatarData);
+      ["profileAvatarPreview", "hudAvatar", "certAvatar"].forEach(id => {
+        const el = document.getElementById(id);
+        if (el) el.innerHTML = html;
+      });
+    }
+
+    function renderWarmupVocab() {
+      document.getElementById("warmupList").innerHTML = WARMUP_VOCAB.map(v => `
+        <div class="ro-subpanel p-3 flex items-center justify-between gap-2">
+          <div>
+            <div class="text-sm sm:text-base font-bold text-white flex items-center gap-1.5">
+              <span>${v.icon}</span> <span>${v.en}</span>
+            </div>
+            <div class="text-xs sm:text-sm font-bold text-emerald-300">${v.th}</div>
+            <div class="text-xs text-amber-200">คำอ่าน: ${v.phonetic}</div>
+          </div>
+          <button onclick="speakText('${v.en.replace(/'/g, "\\'")}', 0.88)"
+            class="ro-btn bg-sky-600 text-white text-lg w-10 h-10 rounded-xl flex items-center justify-center shrink-0">
+            🔊
+          </button>
+        </div>
+      `).join("");
+    }
+
+    function saveState() {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+    }
+
+    function checkSavedState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return;
+        const saved = JSON.parse(raw);
+        if (saved?.profile?.nickname) {
+          state = { ...state, ...saved };
+          if (!Array.isArray(state.stageRecords) || state.stageRecords.length !== SCENARIOS.length) {
+            state.stageRecords = createEmptyStageRecords();
+          }
+          document.getElementById("inputNickname").value = state.profile.nickname;
+          const sel = document.getElementById("inputInstitution");
+          if (Array.from(sel.options).some(o => o.value === state.profile.institution)) {
+            sel.value = state.profile.institution;
+          } else {
+            sel.value = "อื่นๆ";
+            toggleCustomInstitution();
+            document.getElementById("inputCustomInstitution").value = state.profile.institution;
+          }
+          if (getClearedCount() > 0) document.getElementById("resumeBanner").classList.remove("hidden");
+          highlightSelectedPreset();
+        }
+      } catch (e) {}
+    }
+
+    function toggleCustomInstitution() {
+      const val = document.getElementById("inputInstitution").value;
+      document.getElementById("inputCustomInstitution").classList.toggle("hidden", val !== "อื่นๆ");
+    }
+
+    function handleStartProfile() {
+      const nick = document.getElementById("inputNickname").value.trim();
+      if (!nick) {
+        showToast("กรุณากรอกชื่อเล่นผู้เรียนก่อนเริ่มเกมนะครับ");
+        document.getElementById("inputNickname").focus();
+        return;
+      }
+      let inst = document.getElementById("inputInstitution").value;
+      if (inst === "อื่นๆ") inst = document.getElementById("inputCustomInstitution").value.trim() || "ผู้เรียนทั่วไป";
+
+      // If same user replays, keep their best stage records! If new user, reset records.
+      if (state.profile.nickname !== nick) {
+        state.stageRecords = createEmptyStageRecords();
+        state.recoveryCount = 0;
+        state.playCount = 1;
+      } else {
+        state.playCount += 1;
+      }
+
+      state.profile.nickname = nick;
+      state.profile.institution = inst;
+      state.currentIndex = 0;
+      state.sheetsSynced = false;
+
+      updateAvatarDisplays();
+      saveState();
+      showScreen("screen-warmup");
+    }
+
+    function resumeSavedGame() {
+      updateAvatarDisplays();
+      showScreen("screen-game");
+      const firstUncleared = state.stageRecords.findIndex(r => !r.cleared);
+      loadScenario(firstUncleared >= 0 ? firstUncleared : 0);
+    }
+
+    function startGameMap() {
+      showScreen("screen-game");
+      loadScenario(0);
+    }
+
+    // Google Sheets Functions
+    function getSheetsUrl() {
+      return localStorage.getItem(SHEETS_URL_KEY) || IMAGE_CONFIG.DEFAULT_SHEETS_URL || "";
+    }
+    function loadSheetsUrlUI() {
+      const url = getSheetsUrl();
+      document.getElementById("startSheetsUrl").value = url;
+      document.getElementById("modalSheetsUrl").value = url;
+      const startBadge = document.getElementById("startSheetsBadge");
+      const modalStatus = document.getElementById("modalSheetsStatus");
+      const refreshBtn = document.getElementById("btnRefreshSheets");
+      if (url) {
+        startBadge.textContent = "เชื่อมต่อแล้ว";
+        startBadge.className = "text-[11px] font-bold px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300";
+        modalStatus.textContent = "สถานะ: เชื่อมต่อ Google Sheets เรียบร้อยแล้ว";
+        refreshBtn?.classList.remove("hidden");
+      } else {
+        startBadge.textContent = "Demo Mode";
+        startBadge.className = "text-[11px] font-bold px-2 py-0.5 rounded-full bg-slate-700 text-slate-200";
+        modalStatus.textContent = "สถานะ: ยังไม่ได้เชื่อมต่อ (Demo Mode)";
+        refreshBtn?.classList.add("hidden");
+      }
+    }
+    function openSheetsModal() { loadSheetsUrlUI(); document.getElementById("sheetsModal").classList.remove("hidden"); }
+    function closeSheetsModal() { document.getElementById("sheetsModal").classList.add("hidden"); }
+    function saveSheetsUrl(src) {
+      const url = document.getElementById(src === "modal" ? "modalSheetsUrl" : "startSheetsUrl").value.trim();
+      localStorage.setItem(SHEETS_URL_KEY, url);
+      loadSheetsUrlUI();
+      showToast(url ? "บันทึก Google Sheets URL แล้ว!" : "ล้างค่า URL แล้ว");
+    }
+    function clearSheetsUrl() {
+      localStorage.removeItem(SHEETS_URL_KEY);
+      sheetsLeaderboardCache = null;
+      loadSheetsUrlUI();
+      showToast("เปลี่ยนเป็น Demo Mode แล้ว");
+    }
+    async function testSheetsConnection(src) {
+      saveSheetsUrl(src);
+      const url = getSheetsUrl();
+      if (!url) { showToast("กรุณาวาง URL ก่อนทดสอบครับ"); return; }
+      showToast("กำลังทดสอบการเชื่อมต่อ...");
+      try {
+        const res = await fetch(url, { method: "GET" });
+        showToast(res.ok ? "✅ เชื่อมต่อ Google Sheets สำเร็จ!" : "⚠️ สถานะ " + res.status);
+      } catch (e) { showToast("⚠️ ไม่สามารถติดต่อ URL ได้"); }
+    }
+    async function syncResultToGoogleSheets() {
+      const url = getSheetsUrl();
+      const badge = document.getElementById("syncStatusBadge");
+      if (!url) { badge.textContent = "บันทึกในเครื่อง (Demo Mode)"; return; }
+      badge.textContent = "⏳ กำลังบันทึก High Score...";
+      try {
+        const bestScore = getTotalBestScore();
+        const payload = {
+          nickname: state.profile.nickname,
+          institution: state.profile.institution,
+          score: bestScore,
+          checkpoints: getClearedCount(),
+          speakingPass: getSpeakingPassCount(),
+          badge: getBadgeRank(bestScore)
+        };
+        await fetch(url, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain" }, body: JSON.stringify(payload) });
+        state.sheetsSynced = true;
+        saveState();
+        badge.textContent = "✅ บันทึกลง Google Sheets แล้ว";
+      } catch (e) { badge.textContent = "⚠️ ซิงก์ไม่สำเร็จ (บันทึกในเครื่องแล้ว)"; }
+    }
+    async function loadScoresFromSheets() {
+      const url = getSheetsUrl();
+      if (!url) return;
+      showToast("กำลังโหลดคะแนนจาก Google Sheets...");
+      try {
+        const res = await fetch(url);
+        const json = await res.json();
+        if (Array.isArray(json)) {
+          sheetsLeaderboardCache = json.map(r => ({
+            nickname: r.nickname || "ผู้เรียน",
+            institution: r.institution || "ทั่วไป",
+            avatarType: "preset", avatarData: "novice",
+            score: Number(r.score) || 0,
+            cleared: Number(r.checkpoints || r.cleared) || 0,
+            sttPasses: Number(r.speakingPass || r.sttPasses) || 0
+          }));
+          renderDashboard();
+          showToast("โหลดคะแนนล่าสุดเรียบร้อย!");
+        }
+      } catch (e) { showToast("ไม่สามารถโหลดข้อมูลจาก Sheets ได้"); }
+    }
+
+    /* =========================================================================
+       10. HIGH SCORE DASHBOARD (DEDUPLICATED BY NICKNAME)
+       ========================================================================= */
+
+    function finishQuestAndShowDashboard() {
+      document.getElementById("btnBackToGame").classList.add("hidden");
+      document.getElementById("personalCertCard").classList.remove("hidden");
+      showScreen("screen-dashboard");
+      renderDashboard();
+      if (!state.sheetsSynced) syncResultToGoogleSheets();
+    }
+
+    function openDashboardFrom(from) {
+      state.previousScreen = from;
+      document.getElementById("btnBackToGame").classList.remove("hidden");
+      document.getElementById("personalCertCard").classList.toggle("hidden", !state.profile.nickname);
+      showScreen("screen-dashboard");
+      renderDashboard();
+    }
+
+    function closeDashboard() { showScreen(`screen-${state.previousScreen}`); }
+
+    function getCombinedLeaderboard(filterInst) {
+      const raw = sheetsLeaderboardCache ? [...sheetsLeaderboardCache] : DEMO_LEADERBOARD.map(x => ({ ...x }));
+      if (state.profile.nickname) {
+        raw.push({
+          nickname: state.profile.nickname,
+          institution: state.profile.institution,
+          avatarType: state.profile.avatarType,
+          avatarData: state.profile.avatarData,
+          score: getTotalBestScore(),
+          cleared: getClearedCount(),
+          sttPasses: getSpeakingPassCount(),
+          plays: state.playCount,
+          isCurrentUser: true
+        });
+      }
+
+      // Deduplicate by nickname -> keep HIGHEST score only (1 row per learner)
+      const map = new Map();
+      raw.forEach(item => {
+        const key = item.nickname.trim().toLowerCase();
+        const existing = map.get(key);
+        if (!existing) {
+          map.set(key, { ...item, plays: item.plays || 1 });
+        } else {
+          const best = item.score >= existing.score ? item : existing;
+          map.set(key, {
+            ...best,
+            plays: Math.max(existing.plays || 1, item.plays || 1) + (item.isCurrentUser ? 0 : 1),
+            isCurrentUser: existing.isCurrentUser || item.isCurrentUser
+          });
+        }
+      });
+
+      const list = Array.from(map.values());
+      const filtered = filterInst === "ALL" ? list : list.filter(x => x.institution === filterInst);
+      return filtered.sort((a, b) => b.score - a.score || b.sttPasses - a.sttPasses);
+    }
+
+    function renderDashboard() {
+      updateAvatarDisplays();
+      const bestScore = getTotalBestScore();
+      const cleared = getClearedCount();
+      const sttCount = getSpeakingPassCount();
+
+      document.getElementById("certName").textContent = state.profile.nickname || "ผู้เรียน";
+      document.getElementById("certInstitution").textContent = state.profile.institution || "";
+      document.getElementById("certScore").textContent = bestScore;
+      document.getElementById("certCleared").textContent = `${cleared}/8`;
+      document.getElementById("certSttCount").textContent = `${sttCount}/8 ด่าน`;
+      document.getElementById("certRecoveryCount").textContent = `${state.recoveryCount} ครั้ง`;
+      document.getElementById("certBadgeRank").textContent = getBadgeRank(bestScore);
+
+      const titles = [];
+      if (state.recoveryCount > 0) titles.push("🛡️ Recovery Hero");
+      if (sttCount >= 5) titles.push("🎤 Voice Star");
+      document.getElementById("certSpecialTitles").textContent = titles.join(" • ");
+
+      const filterInst = document.getElementById("filterInstitution").value;
+      const data = getCombinedLeaderboard(filterInst);
+
+      document.getElementById("kpiLearners").textContent = data.length;
+      document.getElementById("kpiAvgScore").textContent = data.length
+        ? Math.round(data.reduce((s, x) => s + x.score, 0) / data.length) : 0;
+      const sttUsers = data.filter(x => x.sttPasses > 0).length;
+      document.getElementById("kpiSttRate").textContent = data.length ? `${Math.round((sttUsers / data.length) * 100)}%` : "0%";
+
+      const top3 = [data[1], data[0], data[2]];
+      const heights = ["h-24 bg-slate-200 border-slate-400", "h-32 bg-amber-200 border-amber-500", "h-20 bg-orange-100 border-orange-400"];
+      const medals = ["🥈", "🥇", "🥉"];
+
+      document.getElementById("podiumContainer").innerHTML = top3.map((p, i) => {
+        if (!p) return `<div></div>`;
+        return `
+          <div class="flex flex-col items-center">
+            <div class="ro-avatar w-12 h-12 rounded-full mb-1">${getAvatarHTML(p.avatarType, p.avatarData)}</div>
+            <div class="text-xs sm:text-sm font-bold text-blue-950 truncate max-w-full px-1">${p.nickname}${p.isCurrentUser ? " (คุณ)" : ""}</div>
+            <div class="font-rpg text-xs font-bold text-amber-700 mb-1">${p.score} Z</div>
+            <div class="w-full ${heights[i]} border-2 rounded-t-xl flex items-center justify-center shadow-sm">
+              <span class="text-2xl">${medals[i]}</span>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      document.getElementById("leaderboardBody").innerHTML = data.map((r, i) => `
+        <tr class="${r.isCurrentUser ? "bg-blue-50 font-bold" : ""}">
+          <td class="py-2.5 px-3 font-rpg font-bold text-blue-900">#${i + 1}</td>
+          <td class="py-2.5 px-3">
+            <div class="flex items-center gap-2.5">
+              <div class="ro-avatar w-9 h-9 rounded-full">${getAvatarHTML(r.avatarType, r.avatarData)}</div>
+              <div>
+                <div class="text-slate-900 leading-tight">
+                  ${r.nickname}${r.isCurrentUser ? " (คุณ)" : ""}
+                  ${r.plays > 1 ? `<span class="ml-1 text-[10px] bg-emerald-100 text-emerald-800 px-1.5 py-0.5 rounded-full">ฝึก ${r.plays} รอบ</span>` : ""}
+                </div>
+                <div class="text-xs text-slate-500">${r.institution}</div>
+              </div>
+            </div>
+          </td>
+          <td class="py-2.5 px-3 text-center">${r.cleared}/8</td>
+          <td class="py-2.5 px-3 text-center">🎤 ${r.sttPasses}</td>
+          <td class="py-2.5 px-3 text-right font-rpg font-extrabold text-amber-700">${r.score} Z</td>
+        </tr>
+      `).join("");
+    }
+
+    function exportLeaderboardCSV() {
+      const data = getCombinedLeaderboard(document.getElementById("filterInstitution").value);
+      const headers = ["Rank", "Nickname", "Institution", "CheckpointsCleared", "SpeakingPasses", "HighScore"];
+      const rows = data.map((r, i) => [
+        i + 1, `"${r.nickname.replace(/"/g, '""')}"`, `"${r.institution.replace(/"/g, '""')}"`, r.cleared, r.sttPasses, r.score
+      ].join(","));
+      const blob = new Blob(["\uFEFF" + [headers.join(","), ...rows].join("\n")], { type: "text/csv;charset=utf-8;" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url; a.download = "wat_ban_rai_highscores.csv";
+      document.body.appendChild(a); a.click(); document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast("ดาวน์โหลดไฟล์ CSV เรียบร้อยแล้ว!");
+    }
+
+    function restartGame() {
+      state.playCount += 1;
+      state.currentIndex = 0;
+      saveState();
+      showScreen("screen-game");
+      loadScenario(0);
+    }
+
+    /* =========================================================================
+       11. CANVAS RENDERER (4:5 SCENE + BILINGUAL PLAQUES + GLOWING PATH + NPC)
+       ========================================================================= */
+
+    function handleCanvasClick(event) {
+      if (!canvas) return;
+      const rect = canvas.getBoundingClientRect();
+      const cx = event.clientX - rect.left;
+      const cy = event.clientY - rect.top;
+      if (lastBubbleRect && cx >= lastBubbleRect.x && cx <= lastBubbleRect.x + lastBubbleRect.w &&
+          cy >= lastBubbleRect.y && cy <= lastBubbleRect.y + lastBubbleRect.h) {
+        npc.bubblePop = 0.25;
+        playPromptAudio(0.92);
+        return;
+      }
+      playPromptAudio(0.92);
+    }
+
+    function resizeCanvas() {
+      if (!canvas) return;
+      const rect = canvas.parentElement.getBoundingClientRect();
+      if (!rect.width) return;
+      const dpr = window.devicePixelRatio || 1;
+      canvas.width = rect.width * dpr;
+      canvas.height = rect.height * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      drawMap();
+    }
+
+    function animateNpcAlongPath(nodeKeys, onComplete) {
+      activePath = nodeKeys;
+      activePathStyle = "suspense";
+      animPoints = nodeKeys.map(k => ({ x: MAP_NODES[k].x, y: MAP_NODES[k].y }));
+      animProgress = 0;
+      isAnimating = true;
+      animOnComplete = onComplete;
+      if (animPoints.length <= 1) {
+        setTimeout(() => { isAnimating = false; if (animOnComplete) animOnComplete(); }, 600);
+      }
+    }
+
+    function spawnFloatingText(nx, ny, text, color) {
+      floatingTexts.push({ x: nx, y: ny, text, color, life: 75 });
+    }
+
+    function gameLoop() {
+      frameTick += 0.04;
+      if (isAnimating && animPoints.length > 1) {
+        const totalSegs = animPoints.length - 1;
+        animProgress += 0.022;
+        npc.bobPhase += 0.35;
+        if (Math.random() < 0.35) {
+          dustParticles.push({ x: npc.x + (Math.random() - 0.5) * 0.015, y: npc.y + 0.015, r: 3 + Math.random() * 2, alpha: 0.7 });
+        }
+        if (animProgress >= totalSegs) {
+          const last = animPoints[animPoints.length - 1];
+          npc.x = last.x; npc.y = last.y;
+          isAnimating = false;
+          if (animOnComplete) animOnComplete();
+        } else {
+          const seg = Math.floor(animProgress);
+          const t = animProgress - seg;
+          const p0 = animPoints[seg], p1 = animPoints[seg + 1];
+          if (p1.x < p0.x - 0.005) npc.facing = -1;
+          else if (p1.x > p0.x + 0.005) npc.facing = 1;
+          npc.x = p0.x + (p1.x - p0.x) * t;
+          npc.y = p0.y + (p1.y - p0.y) * t;
+        }
+      } else {
+        npc.bobPhase += 0.07;
+      }
+
+      if (npc.bubblePop < 1) npc.bubblePop = Math.min(1, npc.bubblePop + 0.09);
+      if (npc.emoteTimer > 0) npc.emoteTimer -= 1;
+
+      dustParticles.forEach(p => { p.alpha -= 0.03; p.r += 0.1; });
+      dustParticles = dustParticles.filter(p => p.alpha > 0);
+      floatingTexts.forEach(ft => { ft.y -= 0.0012; ft.life -= 1; });
+      floatingTexts = floatingTexts.filter(ft => ft.life > 0);
+
+      if (canvas && !document.getElementById("screen-game").classList.contains("hidden")) drawMap();
+      requestAnimationFrame(gameLoop);
+    }
+
+    function drawMap() {
+      const w = canvas.clientWidth;
+      const h = canvas.clientHeight;
+      if (!w || !h) return;
+      const sc = SCENARIOS[state.currentIndex] || SCENARIOS[0];
+
+      // Background Scene
+      if (customMapBgImg) {
+        const imgRatio = customMapBgImg.width / customMapBgImg.height;
+        const canRatio = w / h;
+        let dw = w, dh = h, dx = 0, dy = 0;
+        if (imgRatio > canRatio) { dw = h * imgRatio; dx = (w - dw) / 2; }
+        else { dh = w / imgRatio; dy = (h - dh) / 2; }
+        ctx.drawImage(customMapBgImg, dx, dy, dw, dh);
+      } else {
+        const bgGrad = ctx.createLinearGradient(0, 0, 0, h);
+        bgGrad.addColorStop(0, "#0a192f"); bgGrad.addColorStop(1, "#0f2744");
+        ctx.fillStyle = bgGrad;
+        ctx.fillRect(0, 0, w, h);
+      }
+
+      // Bilingual Landmark Nameplates
+      Object.entries(MAP_NODES).forEach(([key, node]) => {
+        if (!node.isLandmark) return;
+        const nx = node.x * w, ny = node.y * h;
+        const hide = sc.isBoss && (key === "parking" || key === "museum");
+        const line1 = hide ? "???" : node.labelEn;
+        const line2 = hide ? "(จุดลับ)" : node.labelTh;
+
+        ctx.font = "bold 8.5px 'Fredoka', 'IBM Plex Sans Thai', sans-serif";
+        const w1 = ctx.measureText(line1).width;
+        ctx.font = "600 9px 'IBM Plex Sans Thai', sans-serif";
+        const w2 = ctx.measureText(line2).width;
+        const boxW = Math.max(w1, w2) + 14;
+        const boxH = 26;
+        const bx = Math.max(4, Math.min(w - boxW - 4, nx - boxW / 2));
+        const by = Math.max(24, Math.min(h - boxH - 4, ny + (node.labelDy || 22)));
+
+        ctx.fillStyle = "rgba(8, 17, 35, 0.88)";
+        ctx.strokeStyle = "rgba(212, 166, 74, 0.85)";
+        ctx.lineWidth = 1.2;
+        ctx.beginPath(); ctx.roundRect(bx, by, boxW, boxH, 6); ctx.fill(); ctx.stroke();
+
+        ctx.textAlign = "center"; ctx.textBaseline = "middle";
+        ctx.fillStyle = "#ffffff";
+        ctx.font = "bold 8.5px 'Fredoka', 'IBM Plex Sans Thai', sans-serif";
+        ctx.fillText(line1, bx + boxW / 2, by + 8.5);
+        ctx.fillStyle = "#fde68a";
+        ctx.font = "600 9px 'IBM Plex Sans Thai', sans-serif";
+        ctx.fillText(line2, bx + boxW / 2, by + 19);
+      });
+
+      // Glowing Target Warp Ring
+      const tgt = MAP_NODES[sc.targetNode];
+      if (tgt) {
+        const pulse = 18 + Math.sin(frameTick * 2.6) * 4;
+        ctx.save();
+        ctx.strokeStyle = "rgba(52, 211, 153, 0.92)";
+        ctx.lineWidth = 3;
+        ctx.beginPath();
+        ctx.ellipse(tgt.x * w, tgt.y * h + 8, pulse, pulse * 0.48, 0, 0, Math.PI * 2);
+        ctx.stroke();
+        ctx.restore();
+      }
+
+      // Glowing Dotted Path
+      if (activePath.length > 1) {
+        ctx.save();
+        const dotColor = activePathStyle === "wrong" ? "#fb7185" : "#4ade80";
+        for (let i = 0; i < activePath.length - 1; i++) {
+          const a = MAP_NODES[activePath[i]], b = MAP_NODES[activePath[i + 1]];
+          const dist = Math.hypot((b.x - a.x) * w, (b.y - a.y) * h);
+          const steps = Math.max(3, Math.floor(dist / 13));
+          for (let s = 0; s <= steps; s++) {
+            const t = s / steps;
+            const dx = (a.x + (b.x - a.x) * t) * w;
+            const dy = (a.y + (b.y - a.y) * t) * h;
+            ctx.fillStyle = dotColor; ctx.shadowColor = dotColor; ctx.shadowBlur = 8;
+            ctx.beginPath(); ctx.arc(dx, dy, 3.6, 0, Math.PI * 2); ctx.fill();
+          }
+        }
+        ctx.restore();
+      }
+
+      // Dust Particles
+      dustParticles.forEach(p => {
+        ctx.fillStyle = `rgba(255, 255, 255, ${Math.max(0, p.alpha)})`;
+        ctx.beginPath(); ctx.arc(p.x * w, p.y * h, p.r, 0, Math.PI * 2); ctx.fill();
+      });
+
+      // Tourist Explorer Sprite
+      const px = npc.x * w, py = npc.y * h;
+      const bob = Math.sin(npc.bobPhase) * (isAnimating ? 3.5 : 1.5);
+
+      ctx.save();
+      ctx.fillStyle = "rgba(0, 0, 0, 0.35)";
+      ctx.beginPath(); ctx.ellipse(px, py + 8, 11, 5, 0, 0, Math.PI * 2); ctx.fill();
+      ctx.translate(px, py + bob);
+      ctx.scale(npc.facing, 1);
+
+      ctx.fillStyle = "#92400e"; ctx.strokeStyle = "#0f172a"; ctx.lineWidth = 1.5;
+      ctx.beginPath(); ctx.roundRect(-12, -10, 7, 13, 3); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = "#2563eb";
+      ctx.beginPath(); ctx.roundRect(-7, -11, 14, 14, 4); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = "#fed7aa";
+      ctx.beginPath(); ctx.arc(0, -17, 8, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = "#d97706";
+      ctx.fillRect(-11, -22, 22, 3);
+      ctx.beginPath(); ctx.roundRect(-6, -28, 12, 7, 3); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = "#0f172a";
+      ctx.beginPath(); ctx.arc(3, -17, 1.4, 0, Math.PI * 2); ctx.fill();
+      ctx.restore();
+
+      // Pop-up Speech Bubble Above Tourist Head
+      const bubbleText = npc.speechBubble ? npc.speechBubble : `🔊 ${sc.promptEn}`;
+      if (bubbleText) {
+        ctx.save();
+        ctx.font = "bold 11.5px 'IBM Plex Sans Thai', sans-serif";
+        const maxBubbleW = Math.min(w - 20, 235);
+        const padX = 11, padY = 7, lineH = 15;
+        const words = bubbleText.split(" ");
+        const lines = [];
+        let curLine = "";
+        for (const word of words) {
+          const test = curLine ? `${curLine} ${word}` : word;
+          if (ctx.measureText(test).width > maxBubbleW - padX * 2 && curLine) {
+            lines.push(curLine); curLine = word;
+          } else { curLine = test; }
+        }
+        if (curLine) lines.push(curLine);
+
+        const maxLineW = Math.max(...lines.map(l => ctx.measureText(l).width));
+        const bw = Math.min(maxBubbleW, Math.max(88, maxLineW + padX * 2));
+        const bh = lines.length * lineH + padY * 2;
+
+        const t = npc.bubblePop;
+        const c1 = 1.70158, c3 = c1 + 1;
+        const popScale = t >= 1 ? 1 : Math.max(0.05, 1 + c3 * Math.pow(t - 1, 3) + c1 * Math.pow(t - 1, 2));
+        const floatY = Math.sin(frameTick * 1.8) * 1.5 + (isSpeakingTTS ? Math.sin(frameTick * 5) * 1.5 : 0);
+
+        const bx = Math.max(8, Math.min(w - bw - 8, px - bw / 2));
+        const by = Math.max(8, py - 38 - bh + floatY);
+        const tailX = Math.max(bx + 14, Math.min(bx + bw - 14, px));
+
+        lastBubbleRect = { x: bx, y: by, w: bw, h: bh };
+
+        ctx.translate(tailX, by + bh + 7);
+        ctx.scale(popScale, popScale);
+        ctx.translate(-tailX, -(by + bh + 7));
+
+        ctx.shadowColor = "rgba(2, 6, 23, 0.48)"; ctx.shadowBlur = 10; ctx.shadowOffsetY = 3;
+        const bGrad = ctx.createLinearGradient(bx, by, bx, by + bh);
+        bGrad.addColorStop(0, "#fffdf5"); bGrad.addColorStop(1, "#f6e7c8");
+        ctx.fillStyle = bGrad;
+        ctx.strokeStyle = isSpeakingTTS ? "#38bdf8" : "#c99a3e";
+        ctx.lineWidth = isSpeakingTTS ? 2.4 : 2;
+        ctx.beginPath(); ctx.roundRect(bx, by, bw, bh, 10); ctx.fill(); ctx.stroke();
+
+        ctx.shadowColor = "transparent";
+        ctx.beginPath(); ctx.moveTo(tailX - 6, by + bh - 1); ctx.lineTo(tailX, by + bh + 7); ctx.lineTo(tailX + 6, by + bh - 1); ctx.closePath();
+        ctx.fillStyle = "#f6e7c8"; ctx.fill();
+        ctx.beginPath(); ctx.moveTo(tailX - 6, by + bh); ctx.lineTo(tailX, by + bh + 7); ctx.lineTo(tailX + 6, by + bh); ctx.stroke();
+
+        ctx.fillStyle = "#0f172a"; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+        lines.forEach((line, idx) => ctx.fillText(line, bx + bw / 2, by + padY + lineH / 2 + idx * lineH));
+
+        if (npc.emote && npc.emoteTimer > 0) {
+          const ex = Math.min(w - 14, bx + bw - 2);
+          const ey = Math.max(14, by - 2 + Math.sin(frameTick * 4) * 2);
+          ctx.fillStyle = "#ffffff"; ctx.strokeStyle = "#d4a64a"; ctx.lineWidth = 1.6;
+          ctx.beginPath(); ctx.arc(ex, ey, 11, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+          ctx.font = "13px sans-serif";
+          ctx.fillText(npc.emote === "heart" ? "❤️" : "💦", ex, ey + 1);
+        }
+        ctx.restore();
+      } else { lastBubbleRect = null; }
+
+      // Floating Score Text
+      floatingTexts.forEach(ft => {
+        ctx.save();
+        ctx.globalAlpha = Math.min(1, ft.life / 25);
+        ctx.font = "bold 13px 'Fredoka', sans-serif"; ctx.textAlign = "center";
+        ctx.strokeStyle = "#0f172a"; ctx.lineWidth = 3;
+        ctx.strokeText(ft.text, ft.x * w, ft.y * h);
+        ctx.fillStyle = ft.color;
+        ctx.fillText(ft.text, ft.x * w, ft.y * h);
+        ctx.restore();
+      });
+    }
+  </script>
+</body>
+</html>
